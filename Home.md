@@ -8,12 +8,12 @@ In de sprint User Needs leer je pleasurable interfaces ontwerpen, maken en teste
 Deze leertaak hoort bij sprint 17 User Needs. Dit is een leertaak die je in een team uitvoert.
 
 Bij deze leertaak hoort voor elk teamlid 3x individueel de deeltaak:
-- [Creative Coding Spike](./creative-coding-spike.md)
-- [Woensdag workshops](./woensdag-workshops.md)
-- [Code/Design review spike één](https://github.com/fdnd-task/user-needs/blob/main/docs/creative-spike1-review.md)
-- [Projectinrichting](https://github.com/fdnd-task/user-needs/blob/main/docs/projectinrichting.md)
-- [Code/Design review spike twee](https://github.com/fdnd-task/user-needs/blob/main/docs/creative-spike2-review.md)
-- [Wrap-up](./wrap-up.md)
+- [Creative Coding Spike](https://github.com/fdnd-task/user-needs/wiki/Creative-coding-spike)
+- [Woensdag workshops](https://github.com/fdnd-task/user-needs/wiki/Woensdag-workshops)
+- [Code/Design review spike één](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-1)
+- [Code/Design review spike twee](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-2)
+- [Wrap-up](https://github.com/fdnd-task/user-needs/wiki/Wrap-up)
+- [Retrospect](https://github.com/fdnd-task/user-needs/wiki/Retrospect)
 
 ## Doel van deze opdracht
 
