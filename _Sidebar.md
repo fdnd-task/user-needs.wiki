@@ -1,7 +1,7 @@
 # Workshops
 
 1. [Instructies](https://github.com/fdnd-task/user-needs/wiki)
-3. [Sprintplanning](https://github.com/fdnd-task/user-needs/wiki/sprintplanning)
+3. [Sprint planning](https://github.com/fdnd-task/user-needs/wiki/sprintplanning)
 2. [Creative Coding Spike](https://github.com/fdnd-task/user-needs/wiki/Creative-coding-spike)
 3. [Woensdag workshops](https://github.com/fdnd-task/user-needs/wiki/Woensdag-workshops)
 4. [Code/Design review spike één](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-1)
