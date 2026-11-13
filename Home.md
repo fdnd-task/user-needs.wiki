@@ -25,7 +25,7 @@ De focus van deze sprint ligt op creative coding, het verkennen van ideeen voor 
 
 Deze opdracht is done als:
 - [ ] je persoonlijk drie creative coding spikes in branches hebt gerealiseerd.
-- [ ] je creative coding spikes zijn getest op RAP/PE principes.
+- [ ] je creative coding spikes 2 en 3 zijn getest op RAP/PE principes.
 - [ ] de verschillende creative coding spikes op het web te bekijken zijn.
 - [ ] je het verschil in performance per spike hebt gedocumenteerd in de pull-requests.
 - [ ] je een keuze hebt gemaakt welke creative coding spikes bijdragen aan de gebruikservaring.
