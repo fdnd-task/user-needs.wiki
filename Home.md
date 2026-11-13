@@ -19,10 +19,6 @@ Bij deze leertaak hoort voor elk teamlid 3x individueel de deeltaak:
 
 Vorig jaar heb je gezien dat gebruikers behoefte hebben aan 'delighters', kleine opvallende interactiemogelijkheden die de gebruiker verrassen. Deze sprint gaan we, afhankelijk van het aantal teamleden, een serie 'delighters' ontwerpen en ontwikkelen. Je leert hierbij iets over het creatieve proces, je verkent technische implementatie van een aantal interactiemogelijkheden, wat de voor- en nadelen zijn en hoe je dit kunt toepassen.
 
-## Werkwijze
-
-Tijdens deze opdracht doorloop je drie keer alle fases van de DLC: **Analyseren**, **Ontwerpen**, **Bouwen**, **Integreren** en **Testen**.
-
 ## Criteria
 
 De focus van deze sprint ligt op creative coding, het verkennen van ideeen voor interactie en samenwerken.
