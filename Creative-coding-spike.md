@@ -49,12 +49,14 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 
 #### Spike 2: New CSS Features
 
-- CSS features die maximaal 6 maanden oud zijn
+- CSS features uit 2026 die in de [baseline checker](https://modern-css.com/whats-new/baseline/) genoemd worden.
+- Diet moet PE opgezet worden
 - Aan de hand van [conceptroulette.fdnd.nl](https://conceptroulette.fdnd.nl)
 
 #### Spike 3: Functional user delight
 
 - In lijn met de huisstijl van de opdrachtgever, vrij in techniek
+- Denk aan de RAPPE principes
 
 #### Creative coding inspiratie:
 
