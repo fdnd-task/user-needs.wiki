@@ -27,10 +27,25 @@ Vervolgens loop je rond en kijk je wat jouw peers hebben gemaakt. Laat je inspir
 
 Na het tellen van de stemmen worden de repo's met de meeste stemmen in Teams gedeeld. 
 
-Vorm een duo en kies samen twee repo's uit die jullie gaan reviewen. Pak de code erbij. Hoe is deze creative coding spike gemaakt? Wat valt jullie op? Schrijf in het random kanaal samen één bericht over wat jullie is opgevallen. Schrijf een mini tutorial hoe iemand anders ook met deze techniek kan werken en voeg eventueel een codepen toe ter verduidelijking. Let ook op hoe het component RAP/PE is gemaakt. Dit kan een onderwerp zijn om op in te zoomen. 
+Vorm een duo en kies samen twee repo's uit die jullie gaan reviewen. Pak de code erbij. Hoe is deze creative coding spike gemaakt? Wat valt jullie op? Schrijf in het random kanaal samen één bericht over wat jullie is opgevallen. Schrijf een mini tutorial hoe iemand anders ook met deze techniek kan werken en voeg eventueel een codepen toe ter verduidelijking.
 
 ### Wat neem ik mee naar volgende week?
 Elke week maken jullie een nieuwe creative spike. Je begint elke week met een leeg canvas. Gebruik de vrijdagen om inspiratie op te doen bij peers. Dit kun je meenemen in het ontwerpen van een nieuwe creative spike volgende week. 
 
 Ook kun je de vrijdagen gebruiken om een user test uit te voeren met een peer. Neem opmerkingen op in het pull-request. Voer opgedane inzichten door en voeg die als commits toe aan het pull-request.
 
+<!--
+## 🎨 CSS Battle 🥊
+
+In het kader van de creatieve spikes gaan we deze sprint elke vrijdag **🎨 CSS Battle'n 🥊!**
+
+Maak een account aan op [https://cssbattle.dev/](https://cssbattle.dev/).
+
+De battles zien er als volgt uit:
+- Je hebt 10 minuten om de challenge te doen, je weet van te voren niet welke challenge het is
+- Na de 10 minuten komen we langs om de score op te schrijven
+- We gaan een leaderbord bijhouden en tijdens de retrospect gaan we een finale houden
+
+Tip om goed te worden in CSS Battle, bekijk deze [video](https://drive.google.com/file/d/1WpBrzVnMrszfwvCRgxxjEtbqRYpfeC7O/view) eens.
+
+-->
