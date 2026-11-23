@@ -37,6 +37,8 @@ Ook kun je de vrijdagen gebruiken om een user test uit te voeren met een peer. N
 <!--
 ## 🎨 CSS Battle 🥊
 
+- Julia miocene vragen voor de tweede week als inspiratie
+
 Als warming up voor de dag, mee starten!
 
 In het kader van de creatieve spikes gaan we deze sprint elke vrijdag **🎨 CSS Battle'n 🥊!**
