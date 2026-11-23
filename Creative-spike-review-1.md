@@ -37,6 +37,8 @@ Ook kun je de vrijdagen gebruiken om een user test uit te voeren met een peer. N
 <!--
 ## 🎨 CSS Battle 🥊
 
+Als warming up voor de dag, mee starten!
+
 In het kader van de creatieve spikes gaan we deze sprint elke vrijdag **🎨 CSS Battle'n 🥊!**
 
 Maak een account aan op [https://cssbattle.dev/](https://cssbattle.dev/).
@@ -47,5 +49,9 @@ De battles zien er als volgt uit:
 - We gaan een leaderbord bijhouden en tijdens de retrospect gaan we een finale houden
 
 Tip om goed te worden in CSS Battle, bekijk deze [video](https://drive.google.com/file/d/1WpBrzVnMrszfwvCRgxxjEtbqRYpfeC7O/view) eens.
+
+Extra bronnen:
+- [Single div drawing](https://hacks.mozilla.org/2014/09/single-div-drawings-with-css/)
+
 
 -->
