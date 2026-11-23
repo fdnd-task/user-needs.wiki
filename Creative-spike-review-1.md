@@ -43,7 +43,7 @@ Maak een account aan op [https://cssbattle.dev/](https://cssbattle.dev/).
 
 De battles zien er als volgt uit:
 - Je hebt 10 minuten om de challenge te doen, je weet van te voren niet welke challenge het is
-- Na de 10 minuten komen we langs om de score op te schrijven
+- Na de 10 minuten komen we langs om het percentage op te schrijven
 - We gaan een leaderbord bijhouden en tijdens de retrospect gaan we een finale houden
 
 Tip om goed te worden in CSS Battle, bekijk deze [video](https://drive.google.com/file/d/1WpBrzVnMrszfwvCRgxxjEtbqRYpfeC7O/view) eens.
