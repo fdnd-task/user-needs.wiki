@@ -1,22 +1,14 @@
-
 # Creative Coding Spike
 
 Ontwerp en maak creatieve oplossingen voor de interface.
 
 ## Context
 
-Deze deeltaak hoort bij sprint 17 User Needs. Dit is een deeltaak die je in totaal drie keer individueel uitvoert. Bij de sprintplanning wordt de opdracht uitgelegd.
-
-Deze deeltaak hoort bij de leertaak:
-- [User Needs](./INSTRUCTIONS.md)
-
-## Doel van deze opdracht
-
-Je leert hoe je met CSS en client-side JS creatieve oplossing voor de interface kan ontwerpen en maken.
+Je gaat deze sprint 3 keer door de cyle van de Creative Coding Spike. Je leert hoe je met GSAP/Threlte, CSS en client-side JS creatieve oplossing voor de interface kan ontwerpen en maken.
 
 ## Werkwijze
 
-Je gaat werken op een manier die in scrum een *programming spike* wordt genoemd. Een spike is een taak gericht op het beantwoorden van een vraag of het verzamelen van informatie. In plaats van het produceren van een verzendbaar product. Bij sommige taken kan niet goed ingeschat worden tot het ontwikkelteam daadwerkelijk wat werk verricht om een technische vraag of ontwerpprobleem op te lossen. De oplossing is dan om een zogenaamde 'spike' te creëren.
+Je gaat werken op een manier die in extreme programming een *programming spike* wordt genoemd. Een spike is een taak gericht op het beantwoorden van een vraag of het verzamelen van informatie. In plaats van het produceren van een productie waardige feature. Bij sommige taken kan niet goed ingeschat worden tot het ontwikkelteam daadwerkelijk wat werk verricht om een technische vraag of ontwerpprobleem op te lossen. Een oplossing is dan om een zogenaamde 'spike' te creëren.
 
 > Creative coding is a type of computer programming in which the goal is to create something expressive instead of something functional. - [Wikipedia](https://en.wikipedia.org/wiki/Creative_coding)
 
@@ -30,11 +22,11 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 2. Maak een branch voor jouw experiment en kies daarvoor een goede naam (dus niet: branch-experiment1-justus)
 3. Maak een tijdsinschatting en schiet issues in voor je taken (lees even verder)
 4. Doe vooronderzoek en bepaal de elementen van jouw stijl. Gebruik screenshots of Pinterest om een verzameling te maken. Neem een collage op in de betreffende issue.
-5. Schets een wireflow voor jouw concept, gebruik eventueel de morphologische kaart. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem jouw schetsen op in de betreffende issue.
+5. Schets een wireflow voor jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem jouw schetsen op in de betreffende issue.
 6. Maak een breakdown schets waarin je onderzoekt hoe je jouw concept met HTML, CSS en Javascript kunt implementeren.
 7. Bespreek jouw schets met teamgenoten of docenten. Neem ook jouw breakdown schets op in de betreffende issue.
 8. Implementeer jouw concept in HTML/CSS/JS en Sveltekit. Beschrijf in de betreffende issue hoe je de belangrijkste dingen voor elkaar krijgt.
-9. Test uitvoerig op RAP/PE principes en beschrijf verschillen in performance in de betreffende issue.
+9. Test uitvoerig op RAP/PE principes (spike 2 en 3) en beschrijf verschillen in performance in de betreffende issue.
 10. Voer een pull-request uit waarin je de belangrijkste zaken uit bovenstaande issues opneemt. (nb. voer het PR nog niet door!)
 11. Publiceer jouw project via Vercel of Netlify naast de bestaande site (je selecteert dan jouw aparte branch).
 12. Laat je concept testen door de tribe bij een user-test tijdens de Design & Code review! Neem opmerkingen op in het pull-request. Voer opgedane inzichten door en voeg die als commits toe aan het pull-request.
