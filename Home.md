@@ -7,7 +7,6 @@ In de sprint User Needs leer je pleasurable interfaces ontwerpen, maken en teste
 
 Deze leertaak hoort bij sprint 17 User Needs. Dit is een leertaak die je in een team uitvoert.
 
-Bij deze leertaak hoort voor elk teamlid 3x individueel de deeltaak:
 - [Creative Coding Spike](https://github.com/fdnd-task/user-needs/wiki/Creative-coding-spike)
 - [Woensdag workshops](https://github.com/fdnd-task/user-needs/wiki/Woensdag-workshops)
 - [Code/Design review spike één](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-1)
@@ -21,7 +20,7 @@ Vorig jaar heb je gezien dat gebruikers behoefte hebben aan 'delighters', kleine
 
 ## Criteria
 
-De focus van deze sprint ligt op creative coding, het verkennen van ideeen voor interactie en samenwerken.
+De focus van deze sprint ligt op creative coding, het verkennen van ideeën voor interactie en samenwerken.
 
 Deze opdracht is done als:
 - [ ] je persoonlijk drie creative coding spikes in branches hebt gerealiseerd.
