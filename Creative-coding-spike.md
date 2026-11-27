@@ -50,6 +50,10 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 - In lijn met de huisstijl van de opdrachtgever, vrij in techniek
 - RAPPE principes zijn hierin doorgevoerd en getest
 
+## Voorbereiding van de woensdag workshop
+
+Je hebt ten minste stappen 1-5 doorlopen om mee te kunnen doen aan woensdag workshops. 
+
 #### Creative coding inspiratie:
 
 - [Pinterest](https://www.pinterest.com/)
