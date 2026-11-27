@@ -1,8 +1,8 @@
 # User Needs — Creative spike
 
-## CSS Battles
+## CSS Battles 💯💯💯
 
-💯 Battle tegen en met elkaar om je css skills te verhogen!
+Battle tegen en met elkaar om je CSS skills te verhogen!
 
 ## Aanpak
 
@@ -20,10 +20,17 @@ Om goed te worden in de CSS battles zijn hier een paar tips & tricks:
 
 - Wordt goed in het gebruik van gradients
 - Ga los met box shadows
-- Ga css shapes oefenen
+- Ga CSS shapes oefenen
 
-https://hacks.mozilla.org/2014/09/single-div-drawings-with-css/
-
+Extra bronnen:
+- [Creating CSS Shapes - Julia Miocene](https://miocene.io/post/shapes/)
+- [Single div drawings - Hacks mozilla](https://hacks.mozilla.org/2014/09/single-div-drawings-with-css/)
+- [Shape lines and arcs - CSS Tricks](https://css-tricks.com/better-css-shapes-using-shape-part-1-lines-and-arcs/)
+- [Modern guide for making css shapes - Smashing magazine](https://www.smashingmagazine.com/2024/05/modern-guide-making-css-shapes/)
+- [Box shadow & clip path - CSS Tricks](https://css-tricks.com/using-box-shadows-and-clip-path-together/)
+- [Pixel art with box shadow](https://codeworkshop.dev/doc/2020-08-09-pixel-art-with-css-box-shadows)
+- [Drawing images with css gradients - CSS Tricks](https://css-tricks.com/drawing-images-with-css-gradients/)
+- [CSS Wavy art - Cassidy Williams](https://cassidoo.co/post/css-wavy-art/)
 
 ## ⚔️ The battle ⚔️
 
@@ -40,19 +47,3 @@ Zoals je ziet zijn er op cssbattle twee type scores, het percentage en met hoe w
 
 
 _💡 ProTip: Oefen tussendoor!!_
-
-
-
-<!--
-### Individueel werk
-
-In deze sprint experimenteer je zelfstandig met ten minste drie andere tech-stacks. Twee frameworks kiezen wij voor je! Krijn geeft les over 11ty, Tripple komt ons helpen met een ander framework. Daarnaast kies je zelf een semi-willekeurige stack op jamstack.org, door een (static) Site Generator te selecteren. Semi-willekeurig omdat je met jouw team in ieder geval allemaal een andere keuze maakt. 
-
-Kijk voor de opdracht in de [Justify Your Techstack](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Justify-your-techstack) deeltaak.
-
-### ✒️ Leervragen
-
-Zet de antwoorden in je learning journal:
-- Hoe ga je ervoor zorgen dat je alles afkrijgt dat deze sprint is gepland?
-- Hoe heb je de sprintplanning ingedeeld als je ook nog veel individueel werk moet plannen?
--->
