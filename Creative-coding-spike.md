@@ -12,7 +12,7 @@ Je gaat werken op een manier die in extreme programming een *programming spike* 
 
 > Creative coding is a type of computer programming in which the goal is to create something expressive instead of something functional. - [Wikipedia](https://en.wikipedia.org/wiki/Creative_coding)
 
-Voor de opdracht van de opdrachtgever ontwerp en maak je creatieve oplossingen voor de interface. Nu de website statisch gegenereerd wordt kun je al je skills inzetten om de interface te verrijken. De bedoeling is dat je gebruikers "oooh" en "aaaah" roepen en niet meer kunnen stoppen met klikken! Of Scrollen! Of gooien!
+Voor de opdracht van de opdrachtgever ontwerp en maak je creatieve oplossingen voor de interface. Nu de website statisch gegenereerd wordt kun je al je skills inzetten om de interface te verrijken. De bedoeling is dat je gebruikers "oooh" en "aaaah" roepen en niet meer kunnen stoppen met klikken! Of Scrollen! Of gooien! Of misschien wel blazen!
 
 Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat testen. Deze sprint ga je in drie *spikes*, 3 experimenten ontwerpen en maken.
 
@@ -22,7 +22,7 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 2. Maak een branch voor jouw experiment en kies daarvoor een goede naam (dus niet: branch-experiment1-justus)
 3. Maak een tijdsinschatting en schiet issues in voor je taken (lees even verder)
 4. Doe vooronderzoek en bepaal de elementen van jouw stijl. Gebruik screenshots of Pinterest om een verzameling te maken. Neem een collage op in de betreffende issue.
-5. Schets een wireflow voor jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem jouw schetsen op in de betreffende issue.
+5. Schets een wireflow voor jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem jouw schetsen op in het betreffende issue.
 6. Maak een breakdown schets waarin je onderzoekt hoe je jouw concept met HTML, CSS en Javascript kunt implementeren.
 7. Bespreek jouw schets met teamgenoten of docenten. Neem ook jouw breakdown schets op in de betreffende issue.
 8. Implementeer jouw concept in HTML/CSS/JS en Sveltekit. Beschrijf in de betreffende issue hoe je de belangrijkste dingen voor elkaar krijgt.
@@ -42,13 +42,13 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 #### Spike 2: New CSS Features
 
 - CSS features uit 2026 die in de [baseline checker](https://modern-css.com/whats-new/baseline/) genoemd worden.
-- Diet moet PE opgezet worden
+- Deze spike wordt met de RAPPE principes opgebouwd
 - Aan de hand van [conceptroulette.fdnd.nl](https://conceptroulette.fdnd.nl)
 
 #### Spike 3: Functional user delight
 
 - In lijn met de huisstijl van de opdrachtgever, vrij in techniek
-- Denk aan de RAPPE principes
+- RAPPE principes zijn hierin doorgevoerd en getest
 
 #### Creative coding inspiratie:
 
