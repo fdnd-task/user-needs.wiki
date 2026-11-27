@@ -32,9 +32,16 @@ De docenten maken een lijst met wie wie gaat reviewen, deze kun je zometeen in h
 1. Clone de repo
 2. Krijg het werkend op jouw computer
 3. Pak vervolgens de code erbij.
-4. Hoe is deze creative coding spike gemaakt? Wat valt je op? Test uitvoerig op RAP/PE principes en beschrijf opvallendheden in een issue.
+4. Hoe is deze creative coding spike gemaakt? Wat valt je op? Test uitvoerig op RAP/PE principes en beschrijf opvallende zaken in een issue.
+
+Review schema op basis van wie aanwezig is:
+
+| Student      | Reviewt | 
+|---|---|
+|         |               |
 
 
+<!--
 | Student      | Reviewt | 
 |--------------|-------------------|
 | Abeer        | Anouk en Miel              |
@@ -76,3 +83,5 @@ De docenten maken een lijst met wie wie gaat reviewen, deze kun je zometeen in h
 | Saif     | Clarice en Fatima    |
 | Yamen    | Fatima en Saif       |
 | Matthijs | Saif en Yamen        |
+
+-->
