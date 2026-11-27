@@ -23,6 +23,10 @@ Voor jouw laptop leg je een A4 papiertje neer en schrijf je bovenaan het blad je
 
 Vervolgens loop je rond en kijk je wat jouw peers hebben gemaakt. Laat je inspireren! Je mag in totaal drie keer stemmen. Dit doe je door jouw naam op het blaadje te noteren van een peer. Je mag niet op jezelf stemmen en de drie stemmen mogen niet bij één persoon worden genoteerd. 
 
+#### Verassingsstap
+
+_Nog even invullen_
+
 #### Reviewen van de repo's met de meeste stemmen
 
 Na het tellen van de stemmen worden de repo's met de meeste stemmen in Teams gedeeld. 
