@@ -7,6 +7,7 @@ In de sprint User Needs leer je pleasurable interfaces ontwerpen, maken en teste
 
 Deze leertaak hoort bij sprint 17 User Needs. Dit is een leertaak die je in een team uitvoert.
 
+- [CSS Battles](https://github.com/fdnd-task/user-needs/wiki/CSS-Battles)
 - [Creative Coding Spike](https://github.com/fdnd-task/user-needs/wiki/Creative-coding-spike)
 - [Woensdag workshops](https://github.com/fdnd-task/user-needs/wiki/Woensdag-workshops)
 - [Code/Design review spike één](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-1)
