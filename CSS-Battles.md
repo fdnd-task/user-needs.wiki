@@ -22,6 +22,35 @@ Om goed te worden in de CSS battles zijn hier een paar tips & tricks:
 - Ga los met box shadows
 - Ga CSS shapes oefenen
 
+### Tips van Sanne
+
+Ik probeer het zelf altijd met een single div op te lossen 😉. Dan zijn box styling props inderdaad handig:
+
+- box shadow (multiple om dezelfde vorm te herhalen)
+- clip-path(2) met polygon() of nu shape() (of moderner border-shape() met polygon() of nu Shape())
+- Gradients(1) - vooral conic is vaak heel handig (+ background-size, background-position, background-repeat)
+- border-radius + corner-shape (ook handig: niet alle hoeken hetzelfde)
+- border (ook anders voor verschillende kanten
+- outline
+- transform zijn soms ook heel handig en dan vooral rotate en transform: skew()
+- soms ook in 3D (CSS Battle — Target #221: Entangled is bijv. heel makkelijk als je een van de 2 cirkels .1deg draait om de X-as)
+
+1 Multiple gradients zijn mooi - maar voor de battle vaak te traag. Meerdere elementen gebruiken is helaas meestal handiger/sneller :(
+
+2 Clippy (https://bennettfeely.com/clippy/) is down :( Dit lijkt een clone (CSS Clip-Path Generator - CSS Portal) - wel met irritante reclames.
+ 
+Ook fijn om creatief te zijn met de elementen/attributen:
+- zelfbedachte elementen zijn lekker kort, bijv: <e>, <f>
+- met attributen van 1 letter <e a> <e b> --> e {}, e[a] {}, e[b] {} - of nesten e {  &[a]{ }  &[b] { } }
+
+Het canvas/viewportje van CSS battle heeft een vast formaat. Dat maakt lomp lay-outen krachtig/snel:
+- fixed (is korter dan absolute :)
+- px gebruiken
+- z-index
+- grid, flex, elementen nesten en co is natuurlijk mooi en elegant - maar alle elementen in de root zetten en fixed maken is vaak handiger/sneller :(
+- ::before en ::after zijn ook mooi voor single div - maar voor CSS battle zijn losse fixed elementen vaak handiger/sneller :(
+
+
 Extra bronnen:
 - [Creating CSS Shapes - Julia Miocene](https://miocene.io/post/shapes/)
 - [Single div drawings - Hacks mozilla](https://hacks.mozilla.org/2014/09/single-div-drawings-with-css/)
@@ -31,6 +60,7 @@ Extra bronnen:
 - [Pixel art with box shadow](https://codeworkshop.dev/doc/2020-08-09-pixel-art-with-css-box-shadows)
 - [Drawing images with css gradients - CSS Tricks](https://css-tricks.com/drawing-images-with-css-gradients/)
 - [CSS Wavy art - Cassidy Williams](https://cassidoo.co/post/css-wavy-art/)
+- [CSS Border radius can do that!](https://9elements.com/blog/css-border-radius-can-do-that/) + [tooltje](https://9elements.github.io/fancy-border-radius/)
 
 ## ⚔️ The battle ⚔️
 
