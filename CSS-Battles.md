@@ -15,6 +15,7 @@ We gaan elke workshop een CSS battle doen met elkaar. Dit zet het creatieve proc
     - https://cssbattle.dev/player/doriend
     - https://cssbattle.dev/player/ju5tu5
     - https://cssbattle.dev/player/krijnhoetmer
+    - https://cssbattle.dev/player/shooft
 
 Om goed te worden in de CSS battles zijn hier een paar tips & tricks:
 
