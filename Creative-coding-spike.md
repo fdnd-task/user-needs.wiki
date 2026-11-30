@@ -52,7 +52,7 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 
 ## Voorbereiding van de woensdag workshop
 
-Je hebt ten minste stappen 1-5 doorlopen om mee te kunnen doen aan woensdag workshops. 
+Je hebt ten minste stappen 1-5 doorlopen om mee te kunnen doen aan woensdag workshops. Zorg dat je voor spike 1 ook GSAP of Threlte hebt geïnstalleerd in je project.
 
 #### Creative coding inspiratie:
 
