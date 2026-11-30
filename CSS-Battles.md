@@ -68,7 +68,7 @@ Extra bronnen:
 We gaan elke workshop een CSS battle doen, je weet van tevoren niet welke. Een CSS battle ziet er als volg uit:
 
 1. Je krijgt van ons het id van de battle, die kun je dan achter deze url plakken: https://cssbattle.dev/play/253 _(dit is een voorbeeld)_
-2. Je hebt 2 minuten de tijd om een plan te bedenken, tip: zorg dat je pen en papier bij de hand hebt een snelle schets gaat je echt op weg helpen
+2. Je hebt 1 minuut de tijd om een plan te bedenken, tip: zorg dat je pen en papier bij de hand hebt een snelle schets gaat je echt op weg helpen
 3. Je krijgt 10 minuten om zo dicht mogelijk bij het eindresultaat te komen
 4. Na 10 minuten laten we het toetsenbord los en komt een docent langs om het percentage op te halen.
 
