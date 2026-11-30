@@ -38,7 +38,7 @@ Ik probeer het zelf altijd met een single div op te lossen 😉. Dan zijn box st
 
 1 Multiple gradients zijn mooi - maar voor de battle vaak te traag. Meerdere elementen gebruiken is helaas meestal handiger/sneller :(
 
-2 Clippy (https://bennettfeely.com/clippy/) is down :( Dit lijkt een clone (CSS Clip-Path Generator - CSS Portal) - wel met irritante reclames.
+2 Clippy (https://bennettfeely.com/clippy/) is down :( Dit lijkt een clone ([CSS Clip-Path Generator](https://www.cssportal.com/css-clip-path-generator/) - CSS Portal) - wel met irritante reclames.
  
 Ook fijn om creatief te zijn met de elementen/attributen:
 - zelfbedachte elementen zijn lekker kort, bijv: <e>, <f>
