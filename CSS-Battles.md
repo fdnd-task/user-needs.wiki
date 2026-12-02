@@ -108,20 +108,15 @@ _💡 ProTip: Oefen tussendoor!!_
 | 23 | Tjeerd Wokke | 76.2 | 2 | 53 | 99.3 |
 | 24 | Roxy Fokker | 74.7 | 2 | 99 | 50.3 |
 | 25 | Lynn van den Bosch | 50.5 | 2 | 24.2 | 76.7 |
-| 26 | Suus ten Voorde | 47.9 | 1 | 95.7 | – |
+| 26 | Suus ten Voorde | 47.9 | 1 | 95.7 | 0 |
 | 27 | Akiko Schermer | 46.3 | 2 | 8.97 | 83.6 |
-| 28 | Heba Handouka | 44.9 | 1 | 89.7 | – |
-| 29 | Mete Sarıgüney | 43 | 1 | 86 | – |
-| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | – |
-| 31 | Julian Davelaar | 42 | 1 | – | 83.9 |
-| 32 | Kevin van Norden | 38.6 | 1 | – | 77.2 |
-| 33 | Sven van Dijk | 38 | 1 | – | 76 |
-| 34 | Emre Bahar | 0.9 | 1 | 1.8 | – |
-| – | Dorien Drees | – | 0 | – | – |
-| – | Gijs Nagtegaal | – | 0 | – | – |
-| – | Jadon Tjon | – | 0 | – | – |
-| – | Joost Faber | – | 0 | – | – |
-| – | Justus Sturkenboom | – | 0 | – | – |
-| – | Koop Reynders | – | 0 | – | – |
-| – | Krijn Hoetmer | – | 0 | – | – |
-| – | Luka Dujakovic | – | 0 | – | – |
+| 28 | Heba Handouka | 44.9 | 1 | 89.7 | 0 |
+| 29 | Mete Sarıgüney | 43 | 1 | 86 | 0 |
+| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | 0 |
+| 31 | Julian Davelaar | 42 | 1 | 0 | 83.9 |
+| 32 | Kevin van Norden | 38.6 | 1 | 0 | 77.2 |
+| 33 | Sven van Dijk | 38 | 1 | 0 | 76 |
+| 34 | Emre Bahar | 0.9 | 1 | 1.8 | 0 |
+| 35 | Gijs Nagtegaal | 0 | 0 | 0 | 0 |
+| 36 | Jadon Tjon | 0 | 0 | 0 | 0 |
+| 27 | Luka Dujakovic | 0 | 0 | 0 | 0 |
