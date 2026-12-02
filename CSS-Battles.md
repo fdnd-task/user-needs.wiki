@@ -78,3 +78,47 @@ Zoals je ziet zijn er op cssbattle twee type scores, het percentage en met hoe w
 
 
 _💡 ProTip: Oefen tussendoor!!_
+
+## Scoreboard
+
+| # | Naam | Gemiddelde | Battles | 30-11-2026 |
+|--:|------|-----------:|--------:|-----:|
+| 1 | Isaac Eswarapatham | 100 | 1 | 100 |
+| 1 | Jasin Ahmed | 100 | 1 | 100 |
+| 1 | Maarten te Poele | 100 | 1 | 100 |
+| 1 | Rowan van Laar | 100 | 1 | 100 |
+| 5 | Sieuwke Sheta | 99.9 | 1 | 99.9 |
+| 6 | Kate Jadi | 99.2 | 1 | 99.2 |
+| 7 | Mathijs Nijhoff | 99 | 1 | 99 |
+| 7 | Roxy Fokker | 99 | 1 | 99 |
+| 9 | Tin Nguyen | 98.5 | 1 | 98.5 |
+| 10 | Chama Elabhar | 98.4 | 1 | 98.4 |
+| 11 | Oumaima el Fakir | 97.4 | 1 | 97.4 |
+| 12 | Yassine Akka | 96.3 | 1 | 96.3 |
+| 13 | Suus ten Voorde | 95.7 | 1 | 95.7 |
+| 14 | Angel Blom | 95.2 | 1 | 95.2 |
+| 15 | Kayleigh van der Ham | 91.7 | 1 | 91.7 |
+| 16 | Thomas Seisveld | 91 | 1 | 91 |
+| 17 | Bronx Postma | 89.7 | 1 | 89.7 |
+| 17 | Heba Handouka | 89.7 | 1 | 89.7 |
+| 19 | Mete Sarıgüney | 86 | 1 | 86 |
+| 19 | Semih Demir | 86 | 1 | 86 |
+| 21 | Seb Bastiaans | 85.7 | 1 | 85.7 |
+| 22 | Mohamed el Ibrahymy | 85.5 | 1 | 85.5 |
+| 23 | Ahlam Adda | 84.1 | 1 | 84.1 |
+| 24 | Khitam Bakkali Nebkhout | 83.9 | 1 | 83.9 |
+| 25 | Tom Zuidervaart | 83.3 | 1 | 83.3 |
+| 26 | Tjeerd Wokke | 53 | 1 | 53 |
+| 27 | Lynn van den Bosch | 24.2 | 1 | 24.2 |
+| 28 | Emre Bahar | 1.8 | 1 | 1.8 |
+| – | Dorien Drees | – | 0 | – |
+| – | Gijs Nagtegaal | – | 0 | – |
+| – | Jadon Tjon | – | 0 | – |
+| – | Joost Faber | – | 0 | – |
+| – | Julian Davelaar | – | 0 | – |
+| – | Justus Sturkenboom | – | 0 | – |
+| – | Kevin van Norden | – | 0 | – |
+| – | Koop Reynders | – | 0 | – |
+| – | Krijn Hoetmer | – | 0 | – |
+| – | Luka Dujakovic | – | 0 | – |
+| – | Sven van Dijk | – | 0 | – |
