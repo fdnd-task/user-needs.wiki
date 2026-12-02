@@ -79,7 +79,7 @@ Zoals je ziet zijn er op cssbattle twee type scores, het percentage en met hoe w
 
 _💡 ProTip: Oefen tussendoor!!_
 
-## Scoreboard
+## Scoreboard 💯
 
 | # | Naam | Gemiddelde | Battles | 30-11-2026 |
 |--:|------|-----------:|--------:|-----:|
