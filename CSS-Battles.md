@@ -81,44 +81,47 @@ _💡 ProTip: Oefen tussendoor!!_
 
 ## Scoreboard 💯
 
-| # | Naam | Gemiddelde | Battles | 30-11-2026 |
-|--:|------|-----------:|--------:|-----:|
-| 1 | Isaac Eswarapatham | 100 | 1 | 100 |
-| 1 | Jasin Ahmed | 100 | 1 | 100 |
-| 1 | Maarten te Poele | 100 | 1 | 100 |
-| 1 | Rowan van Laar | 100 | 1 | 100 |
-| 5 | Sieuwke Sheta | 99.9 | 1 | 99.9 |
-| 6 | Kate Jadi | 99.2 | 1 | 99.2 |
-| 7 | Mathijs Nijhoff | 99 | 1 | 99 |
-| 7 | Roxy Fokker | 99 | 1 | 99 |
-| 9 | Tin Nguyen | 98.5 | 1 | 98.5 |
-| 10 | Chama Elabhar | 98.4 | 1 | 98.4 |
-| 11 | Oumaima el Fakir | 97.4 | 1 | 97.4 |
-| 12 | Yassine Akka | 96.3 | 1 | 96.3 |
-| 13 | Suus ten Voorde | 95.7 | 1 | 95.7 |
-| 14 | Angel Blom | 95.2 | 1 | 95.2 |
-| 15 | Kayleigh van der Ham | 91.7 | 1 | 91.7 |
-| 16 | Thomas Seisveld | 91 | 1 | 91 |
-| 17 | Bronx Postma | 89.7 | 1 | 89.7 |
-| 17 | Heba Handouka | 89.7 | 1 | 89.7 |
-| 19 | Mete Sarıgüney | 86 | 1 | 86 |
-| 19 | Semih Demir | 86 | 1 | 86 |
-| 21 | Seb Bastiaans | 85.7 | 1 | 85.7 |
-| 22 | Mohamed el Ibrahymy | 85.5 | 1 | 85.5 |
-| 23 | Ahlam Adda | 84.1 | 1 | 84.1 |
-| 24 | Khitam Bakkali Nebkhout | 83.9 | 1 | 83.9 |
-| 25 | Tom Zuidervaart | 83.3 | 1 | 83.3 |
-| 26 | Tjeerd Wokke | 53 | 1 | 53 |
-| 27 | Lynn van den Bosch | 24.2 | 1 | 24.2 |
-| 28 | Emre Bahar | 1.8 | 1 | 1.8 |
-| – | Dorien Drees | – | 0 | – |
-| – | Gijs Nagtegaal | – | 0 | – |
-| – | Jadon Tjon | – | 0 | – |
-| – | Joost Faber | – | 0 | – |
-| – | Julian Davelaar | – | 0 | – |
-| – | Justus Sturkenboom | – | 0 | – |
-| – | Kevin van Norden | – | 0 | – |
-| – | Koop Reynders | – | 0 | – |
-| – | Krijn Hoetmer | – | 0 | – |
-| – | Luka Dujakovic | – | 0 | – |
-| – | Sven van Dijk | – | 0 | – |
+| # | Naam | Gemiddelde | Battles | 30-11-2026 | 02-12-2026 |
+|--:|------|-----------:|--------:|-----:|-----:|
+| 1 | Isaac Eswarapatham | 98.2 | 2 | 100 | 96.3 |
+| 2 | Mathijs Nijhoff | 97.6 | 2 | 99 | 96.2 |
+| 2 | Sieuwke Sheta | 97.6 | 2 | 99.9 | 95.3 |
+| 4 | Tin Nguyen | 96.9 | 2 | 98.5 | 95.3 |
+| 5 | Jasin Ahmed | 96.3 | 2 | 100 | 92.6 |
+| 6 | Kate Jadi | 95.2 | 2 | 99.2 | 91.2 |
+| 7 | Maarten te Poele | 94.9 | 2 | 100 | 89.7 |
+| 8 | Inez El Azzouzi | 94.1 | 2 | 91.7 | 96.4 |
+| 9 | Rowan van Laar | 90.5 | 2 | 100 | 81 |
+| 10 | Yassine Akka | 90.4 | 2 | 96.3 | 84.4 |
+| 11 | Bronx Postma | 89 | 2 | 89.7 | 88.2 |
+| 12 | Thomas Seisveld | 88.5 | 2 | 91 | 86 |
+| 13 | Mohamed el Ibrahymy | 87.9 | 2 | 85.5 | 90.3 |
+| 14 | Tom Zuidervaart | 87.7 | 2 | 83.3 | 92.1 |
+| 15 | Nadira Ben Salah | 87.1 | 2 | 86.1 | 88 |
+| 16 | Oumaima el Fakir | 87 | 2 | 97.4 | 76.6 |
+| 17 | Chama Elabhar | 86.1 | 2 | 98.4 | 73.7 |
+| 18 | Semih Demir | 86 | 2 | 86 | 85.9 |
+| 19 | Kayleigh van der Ham | 85.3 | 2 | 91.7 | 78.8 |
+| 20 | Angel Blom | 80.6 | 2 | 95.2 | 66 |
+| 21 | Khitam Bakkali Nebkhout | 80.5 | 2 | 83.9 | 77.1 |
+| 22 | Seb Bastiaans | 79.7 | 2 | 85.7 | 73.7 |
+| 23 | Tjeerd Wokke | 76.2 | 2 | 53 | 99.3 |
+| 24 | Roxy Fokker | 74.7 | 2 | 99 | 50.3 |
+| 25 | Lynn van den Bosch | 50.5 | 2 | 24.2 | 76.7 |
+| 26 | Suus ten Voorde | 47.9 | 1 | 95.7 | – |
+| 27 | Akiko Schermer | 46.3 | 2 | 8.97 | 83.6 |
+| 28 | Heba Handouka | 44.9 | 1 | 89.7 | – |
+| 29 | Mete Sarıgüney | 43 | 1 | 86 | – |
+| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | – |
+| 31 | Julian Davelaar | 42 | 1 | – | 83.9 |
+| 32 | Kevin van Norden | 38.6 | 1 | – | 77.2 |
+| 33 | Sven van Dijk | 38 | 1 | – | 76 |
+| 34 | Emre Bahar | 0.9 | 1 | 1.8 | – |
+| – | Dorien Drees | – | 0 | – | – |
+| – | Gijs Nagtegaal | – | 0 | – | – |
+| – | Jadon Tjon | – | 0 | – | – |
+| – | Joost Faber | – | 0 | – | – |
+| – | Justus Sturkenboom | – | 0 | – | – |
+| – | Koop Reynders | – | 0 | – | – |
+| – | Krijn Hoetmer | – | 0 | – | – |
+| – | Luka Dujakovic | – | 0 | – | – |
