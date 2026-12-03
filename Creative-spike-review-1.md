@@ -4,9 +4,12 @@
 
 Deze week hebben jullie gewerkt aan de eerste creative coding spike. Voor de opdracht van de opdrachtgever heb je een ontwerp gemaakt voor creatieve oplossingen voor de interface. Deze ben je vervolgens gaan bouwen met (één van) de JS libraries van deze week (`GSAP` en `Threlte.xyz`). 
 
-<!--
-### Aanpak
 
+### Aanpak
+Vandaag gaan jullie de creative spikes van elkaar bekijken. 
+
+
+<!--
 Vandaag gaan jullie de creative spikes van elkaar bekijken en aantal daarvan gaan jullie verder onderzoeken. Je presenteert allereerst jouw gemaakte werk in een marktsetting. Studenten en docenten lopen bij iedereen langs en mogen stemmen op de meest creatieve, complexe en vetste spike die is gemaakt. Je mag drie keer een stem uitbrengen. Vervolgens worden de repo's met de meeste stemmen gedeeld in _Teams_ en ga je in een duo de code bekijken en daar een geleerde les over delen in het _random_ kanaal. 
 
 ### Presenteren van je werk: 
