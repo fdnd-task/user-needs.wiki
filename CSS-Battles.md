@@ -74,7 +74,9 @@ We gaan elke workshop een CSS battle doen, je weet van tevoren niet welke. Een C
 
 We gaan een leaderboard bijhouden van de **percentages** en op vrijdag 18 december gaan we de grand finale houden. Dit wordt een onderdeel van de gezelligheid van het eindejaarsfeestje. 
 
-Zoals je ziet zijn er op cssbattle twee type scores, het percentage en met hoe weinig code je het eindresultaat kunt bereiken. In de FDND CSS battles letten we alleen op het percentage. Maar kijk eens bij andere spelers en hoe zij met zo min mogelijk code het eindresultaat bereiken, echt insane!
+Zoals je ziet zijn er op cssbattle twee type scores, het percentage en met hoe weinig code je het eindresultaat kunt bereiken. In de FDND CSS battles letten we alleen op het percentage. 
+
+Tijdens The End Of The Year Event doen we de finales tussen de 6 beste CSS battle spelers. 
 
 
 _💡 ProTip: Oefen tussendoor!!_
@@ -82,41 +84,41 @@ _💡 ProTip: Oefen tussendoor!!_
 ## Scoreboard 💯
 
 | # | Naam | Gemiddelde | Battles | 30-11-2026 | 02-12-2026 | 04-12-2026 |
-|--:|------|-----------:|--------:|-----:|-----:|-----:| 
-| 1 | Isaac Eswarapatham | 98.2 | 2 | 100 | 96.3 | |
-| 2 | Mathijs Nijhoff | 97.6 | 2 | 99 | 96.2 | |
-| 2 | Sieuwke Sheta | 97.6 | 2 | 99.9 | 95.3 | 99.9 |
-| 4 | Tin Nguyen | 96.9 | 2 | 98.5 | 95.3 | |
-| 5 | Jasin Ahmed | 96.3 | 2 | 100 | 92.6 | 99 |
-| 6 | Kate Jadi | 95.2 | 2 | 99.2 | 91.2 | 93.3 |
-| 7 | Maarten te Poele | 94.9 | 2 | 100 | 89.7 | 99.9 |
-| 8 | Inez El Azzouzi | 94.1 | 2 | 91.7 | 96.4 | 93.9 |
-| 9 | Rowan van Laar | 90.5 | 2 | 100 | 81 | 99 |
-| 10 | Yassine Akka | 90.4 | 2 | 96.3 | 84.4 | 95.6 |
-| 11 | Bronx Postma | 89 | 2 | 89.7 | 88.2 | |
-| 12 | Thomas Seisveld | 88.5 | 2 | 91 | 86 | |
-| 13 | Mohamed el Ibrahymy | 87.9 | 2 | 85.5 | 90.3 | 94.3 |
-| 14 | Tom Zuidervaart | 87.7 | 2 | 83.3 | 92.1 | 90.5 |
-| 15 | Nadira Ben Salah | 87.1 | 2 | 86.1 | 88 | |
-| 16 | Oumaima el Fakir | 87 | 2 | 97.4 | 76.6 | 91.3 |
-| 17 | Chama Elabhar | 86.1 | 2 | 98.4 | 73.7 | 99 |
-| 18 | Semih Demir | 86 | 2 | 86 | 85.9 | 90.1 |
-| 19 | Kayleigh van der Ham | 85.3 | 2 | 91.7 | 78.8 | |
-| 20 | Angel Blom | 80.6 | 2 | 95.2 | 66 | 84.8 |
-| 21 | Khitam Bakkali Nebkhout | 80.5 | 2 | 83.9 | 77.1 | 82.5 |
-| 22 | Seb Bastiaans | 79.7 | 2 | 85.7 | 73.7 | 87.7 |
-| 23 | Tjeerd Wokke | 76.2 | 2 | 53 | 99.3 | 98.8 |
-| 24 | Roxy Fokker | 74.7 | 2 | 99 | 50.3 | |
-| 25 | Lynn van den Bosch | 50.5 | 2 | 24.2 | 76.7 | 94.1 |
-| 26 | Suus ten Voorde | 47.9 | 1 | 95.7 | 0 | |
-| 27 | Akiko Schermer | 46.3 | 2 | 8.97 | 83.6 | |
-| 28 | Heba Handouka | 44.9 | 1 | 89.7 | 0 | |
-| 29 | Mete Sarıgüney | 43 | 1 | 86 | 0 | 80.8 |
-| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | 0 | 80.8 |
-| 31 | Julian Davelaar | 42 | 1 | 0 | 83.9 | 93.5 |
-| 32 | Kevin van Norden | 38.6 | 1 | 0 | 77.2 | 99.2 |
-| 33 | Sven van Dijk | 38 | 1 | 0 | 76 | |
-| 34 | Emre Bahar | 0.9 | 1 | 1.8 | 0 | |
-| 35 | Gijs Nagtegaal | 0 | 0 | 0 | 0 | |
-| 36 | Jadon Tjon | 0 | 0 | 0 | 0 | 90.2 |
-| 27 | Luka Dujakovic | 0 | 0 | 0 | 0 | |
+|--:|------|-----------:|--------:|-----:|-----:|-----:|
+| 1 | Sieuwke Sheta | 98.4 | 3 | 99.9 | 95.3 | 99.9 |
+| 2 | Jasin Ahmed | 97.2 | 3 | 100 | 92.6 | 99 |
+| 3 | Maarten te Poele | 96.5 | 3 | 100 | 89.7 | 99.9 |
+| 4 | Kate Jadi | 94.6 | 3 | 99.2 | 91.2 | 93.3 |
+| 5 | Inez El Azzouzi | 94 | 3 | 91.7 | 96.4 | 93.9 |
+| 6 | Rowan van Laar | 93.3 | 3 | 100 | 81 | 99 |
+| 7 | Yassine Akka | 92.1 | 3 | 96.3 | 84.4 | 95.6 |
+| 8 | Chama Elabhar | 90.4 | 3 | 98.4 | 73.7 | 99 |
+| 9 | Mohamed el Ibrahymy | 90 | 3 | 85.5 | 90.3 | 94.3 |
+| 10 | Tom Zuidervaart | 88.6 | 3 | 83.3 | 92.1 | 90.5 |
+| 11 | Oumaima el Fakir | 88.4 | 3 | 97.4 | 76.6 | 91.3 |
+| 12 | Semih Demir | 87.3 | 3 | 86 | 85.9 | 90.1 |
+| 13 | Tjeerd Wokke | 83.7 | 3 | 53 | 99.3 | 98.8 |
+| 14 | Seb Bastiaans | 82.4 | 3 | 85.7 | 73.7 | 87.7 |
+| 15 | Angel Blom | 82 | 3 | 95.2 | 66 | 84.8 |
+| 16 | Khitam Bakkali Nebkhout | 81.2 | 3 | 83.9 | 77.1 | 82.5 |
+| 17 | Isaac Eswarapatham | 65.4 | 2 | 100 | 96.3 | 0 |
+| 18 | Mathijs Nijhoff | 65.1 | 2 | 99 | 96.2 | 0 |
+| 19 | Lynn van den Bosch | 65 | 3 | 24.2 | 76.7 | 94.1 |
+| 20 | Tin Nguyen | 64.6 | 2 | 98.5 | 95.3 | 0 |
+| 21 | Bronx Postma | 59.3 | 2 | 89.7 | 88.2 | 0 |
+| 22 | Julian Davelaar | 59.1 | 2 | 0 | 83.9 | 93.5 |
+| 23 | Thomas Seisveld | 59 | 2 | 91 | 86 | 0 |
+| 24 | Kevin van Norden | 58.8 | 2 | 0 | 77.2 | 99.2 |
+| 25 | Nadira Ben Salah | 58 | 2 | 86.1 | 88 | 0 |
+| 26 | Kayleigh van der Ham | 56.8 | 2 | 91.7 | 78.8 | 0 |
+| 27 | Mete Sarıgüney | 55.6 | 2 | 86 | 0 | 80.8 |
+| 28 | Ahlam Adda | 55 | 2 | 84.1 | 0 | 80.8 |
+| 29 | Roxy Fokker | 49.8 | 2 | 99 | 50.3 | 0 |
+| 30 | Suus ten Voorde | 31.9 | 1 | 95.7 | 0 | 0 |
+| 31 | Akiko Schermer | 30.9 | 2 | 8.97 | 83.6 | 0 |
+| 32 | Jadon Tjon | 30.1 | 1 | 0 | 0 | 90.2 |
+| 33 | Heba Handouka | 29.9 | 1 | 89.7 | 0 | 0 |
+| 34 | Sven van Dijk | 25.3 | 1 | 0 | 76 | 0 |
+| 35 | Emre Bahar | 0.6 | 1 | 1.8 | 0 | 0 |
+| 36 | Gijs Nagtegaal | 0 | 0 | 0 | 0 | 0 |
+| 36 | Luka Dujakovic | 0 | 0 | 0 | 0 | 0 |
