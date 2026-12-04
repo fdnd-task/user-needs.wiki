@@ -85,38 +85,38 @@ _💡 ProTip: Oefen tussendoor!!_
 |--:|------|-----------:|--------:|-----:|-----:|-----:| 
 | 1 | Isaac Eswarapatham | 98.2 | 2 | 100 | 96.3 | |
 | 2 | Mathijs Nijhoff | 97.6 | 2 | 99 | 96.2 | |
-| 2 | Sieuwke Sheta | 97.6 | 2 | 99.9 | 95.3 | |
+| 2 | Sieuwke Sheta | 97.6 | 2 | 99.9 | 95.3 | 99.9 |
 | 4 | Tin Nguyen | 96.9 | 2 | 98.5 | 95.3 | |
-| 5 | Jasin Ahmed | 96.3 | 2 | 100 | 92.6 | |
-| 6 | Kate Jadi | 95.2 | 2 | 99.2 | 91.2 | |
-| 7 | Maarten te Poele | 94.9 | 2 | 100 | 89.7 | |
-| 8 | Inez El Azzouzi | 94.1 | 2 | 91.7 | 96.4 | |
-| 9 | Rowan van Laar | 90.5 | 2 | 100 | 81 | |
-| 10 | Yassine Akka | 90.4 | 2 | 96.3 | 84.4 | |
+| 5 | Jasin Ahmed | 96.3 | 2 | 100 | 92.6 | 99 |
+| 6 | Kate Jadi | 95.2 | 2 | 99.2 | 91.2 | 93.3 |
+| 7 | Maarten te Poele | 94.9 | 2 | 100 | 89.7 | 99.9 |
+| 8 | Inez El Azzouzi | 94.1 | 2 | 91.7 | 96.4 | 93.9 |
+| 9 | Rowan van Laar | 90.5 | 2 | 100 | 81 | 99 |
+| 10 | Yassine Akka | 90.4 | 2 | 96.3 | 84.4 | 95.6 |
 | 11 | Bronx Postma | 89 | 2 | 89.7 | 88.2 | |
 | 12 | Thomas Seisveld | 88.5 | 2 | 91 | 86 | |
-| 13 | Mohamed el Ibrahymy | 87.9 | 2 | 85.5 | 90.3 | |
-| 14 | Tom Zuidervaart | 87.7 | 2 | 83.3 | 92.1 | |
+| 13 | Mohamed el Ibrahymy | 87.9 | 2 | 85.5 | 90.3 | 94.3 |
+| 14 | Tom Zuidervaart | 87.7 | 2 | 83.3 | 92.1 | 90.5 |
 | 15 | Nadira Ben Salah | 87.1 | 2 | 86.1 | 88 | |
-| 16 | Oumaima el Fakir | 87 | 2 | 97.4 | 76.6 | |
-| 17 | Chama Elabhar | 86.1 | 2 | 98.4 | 73.7 | |
-| 18 | Semih Demir | 86 | 2 | 86 | 85.9 | |
+| 16 | Oumaima el Fakir | 87 | 2 | 97.4 | 76.6 | 91.3 |
+| 17 | Chama Elabhar | 86.1 | 2 | 98.4 | 73.7 | 99 |
+| 18 | Semih Demir | 86 | 2 | 86 | 85.9 | 90.1 |
 | 19 | Kayleigh van der Ham | 85.3 | 2 | 91.7 | 78.8 | |
-| 20 | Angel Blom | 80.6 | 2 | 95.2 | 66 | |
-| 21 | Khitam Bakkali Nebkhout | 80.5 | 2 | 83.9 | 77.1 | |
-| 22 | Seb Bastiaans | 79.7 | 2 | 85.7 | 73.7 | |
-| 23 | Tjeerd Wokke | 76.2 | 2 | 53 | 99.3 | |
+| 20 | Angel Blom | 80.6 | 2 | 95.2 | 66 | 84.8 |
+| 21 | Khitam Bakkali Nebkhout | 80.5 | 2 | 83.9 | 77.1 | 82.5 |
+| 22 | Seb Bastiaans | 79.7 | 2 | 85.7 | 73.7 | 87.7 |
+| 23 | Tjeerd Wokke | 76.2 | 2 | 53 | 99.3 | 98.8 |
 | 24 | Roxy Fokker | 74.7 | 2 | 99 | 50.3 | |
-| 25 | Lynn van den Bosch | 50.5 | 2 | 24.2 | 76.7 | |
+| 25 | Lynn van den Bosch | 50.5 | 2 | 24.2 | 76.7 | 94.1 |
 | 26 | Suus ten Voorde | 47.9 | 1 | 95.7 | 0 | |
 | 27 | Akiko Schermer | 46.3 | 2 | 8.97 | 83.6 | |
 | 28 | Heba Handouka | 44.9 | 1 | 89.7 | 0 | |
-| 29 | Mete Sarıgüney | 43 | 1 | 86 | 0 | |
-| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | 0 | |
-| 31 | Julian Davelaar | 42 | 1 | 0 | 83.9 | |
-| 32 | Kevin van Norden | 38.6 | 1 | 0 | 77.2 | |
+| 29 | Mete Sarıgüney | 43 | 1 | 86 | 0 | 80.8 |
+| 30 | Ahlam Adda | 42.1 | 1 | 84.1 | 0 | 80.8 |
+| 31 | Julian Davelaar | 42 | 1 | 0 | 83.9 | 93.5 |
+| 32 | Kevin van Norden | 38.6 | 1 | 0 | 77.2 | 99.2 |
 | 33 | Sven van Dijk | 38 | 1 | 0 | 76 | |
 | 34 | Emre Bahar | 0.9 | 1 | 1.8 | 0 | |
 | 35 | Gijs Nagtegaal | 0 | 0 | 0 | 0 | |
-| 36 | Jadon Tjon | 0 | 0 | 0 | 0 | |
+| 36 | Jadon Tjon | 0 | 0 | 0 | 0 | 90.2 |
 | 27 | Luka Dujakovic | 0 | 0 | 0 | 0 | |
