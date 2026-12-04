@@ -87,24 +87,24 @@ _💡 ProTip: Oefen tussendoor!!_
 |--:|------|-----------:|--------:|-----:|-----:|-----:|
 | 1 | Sieuwke Sheta | 98.4 | 3 | 99.9 | 95.3 | 99.9 |
 | 2 | Jasin Ahmed | 97.2 | 3 | 100 | 92.6 | 99 |
-| 3 | Maarten te Poele | 96.5 | 3 | 100 | 89.7 | 99.9 |
-| 4 | Kate Jadi | 94.6 | 3 | 99.2 | 91.2 | 93.3 |
-| 5 | Inez El Azzouzi | 94 | 3 | 91.7 | 96.4 | 93.9 |
-| 6 | Rowan van Laar | 93.3 | 3 | 100 | 81 | 99 |
-| 7 | Yassine Akka | 92.1 | 3 | 96.3 | 84.4 | 95.6 |
-| 8 | Chama Elabhar | 90.4 | 3 | 98.4 | 73.7 | 99 |
-| 9 | Mohamed el Ibrahymy | 90 | 3 | 85.5 | 90.3 | 94.3 |
-| 10 | Tom Zuidervaart | 88.6 | 3 | 83.3 | 92.1 | 90.5 |
-| 11 | Oumaima el Fakir | 88.4 | 3 | 97.4 | 76.6 | 91.3 |
-| 12 | Semih Demir | 87.3 | 3 | 86 | 85.9 | 90.1 |
-| 13 | Tjeerd Wokke | 83.7 | 3 | 53 | 99.3 | 98.8 |
-| 14 | Seb Bastiaans | 82.4 | 3 | 85.7 | 73.7 | 87.7 |
-| 15 | Angel Blom | 82 | 3 | 95.2 | 66 | 84.8 |
-| 16 | Khitam Bakkali Nebkhout | 81.2 | 3 | 83.9 | 77.1 | 82.5 |
-| 17 | Isaac Eswarapatham | 65.4 | 2 | 100 | 96.3 | 0 |
-| 18 | Mathijs Nijhoff | 65.1 | 2 | 99 | 96.2 | 0 |
-| 19 | Lynn van den Bosch | 65 | 3 | 24.2 | 76.7 | 94.1 |
-| 20 | Tin Nguyen | 64.6 | 2 | 98.5 | 95.3 | 0 |
+| 3 | Tin Nguyen | 96.9 | 3 | 98.5 | 95.3 | 97 |
+| 4 | Maarten te Poele | 96.5 | 3 | 100 | 89.7 | 99.9 |
+| 5 | Kate Jadi | 94.6 | 3 | 99.2 | 91.2 | 93.3 |
+| 6 | Inez El Azzouzi | 94 | 3 | 91.7 | 96.4 | 93.9 |
+| 7 | Rowan van Laar | 93.3 | 3 | 100 | 81 | 99 |
+| 8 | Yassine Akka | 92.1 | 3 | 96.3 | 84.4 | 95.6 |
+| 9 | Chama Elabhar | 90.4 | 3 | 98.4 | 73.7 | 99 |
+| 10 | Mohamed el Ibrahymy | 90 | 3 | 85.5 | 90.3 | 94.3 |
+| 11 | Tom Zuidervaart | 88.6 | 3 | 83.3 | 92.1 | 90.5 |
+| 12 | Oumaima el Fakir | 88.4 | 3 | 97.4 | 76.6 | 91.3 |
+| 13 | Semih Demir | 87.3 | 3 | 86 | 85.9 | 90.1 |
+| 14 | Tjeerd Wokke | 83.7 | 3 | 53 | 99.3 | 98.8 |
+| 15 | Seb Bastiaans | 82.4 | 3 | 85.7 | 73.7 | 87.7 |
+| 16 | Angel Blom | 82 | 3 | 95.2 | 66 | 84.8 |
+| 17 | Khitam Bakkali Nebkhout | 81.2 | 3 | 83.9 | 77.1 | 82.5 |
+| 18 | Isaac Eswarapatham | 65.4 | 2 | 100 | 96.3 | 0 |
+| 19 | Mathijs Nijhoff | 65.1 | 2 | 99 | 96.2 | 0 |
+| 20 | Lynn van den Bosch | 65 | 3 | 24.2 | 76.7 | 94.1 |
 | 21 | Bronx Postma | 59.3 | 2 | 89.7 | 88.2 | 0 |
 | 22 | Julian Davelaar | 59.1 | 2 | 0 | 83.9 | 93.5 |
 | 23 | Thomas Seisveld | 59 | 2 | 91 | 86 | 0 |
