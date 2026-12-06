@@ -59,3 +59,4 @@ Je hebt ten minste stappen 1-5 doorlopen om mee te kunnen doen aan woensdag work
 - [Pinterest](https://www.pinterest.com/)
 - [Site of the day - Awwwards](https://www.awwwards.com/websites/)
 - [Playground Codrops](https://tympanus.net/codrops/category/playground/)
+- [Josh W Comeau](https://www.joshwcomeau.com/animation/)
