@@ -60,3 +60,8 @@ Je hebt ten minste stappen 1-5 doorlopen om mee te kunnen doen aan woensdag work
 - [Site of the day - Awwwards](https://www.awwwards.com/websites/)
 - [Playground Codrops](https://tympanus.net/codrops/category/playground/)
 - [Josh W Comeau](https://www.joshwcomeau.com/animation/)
+- [Bokeh effect with CSS random - Polypane](https://polypane.app/blog/experimenting-with-the-new-pure-css-random-function/)
+- [Bouncy text with CSS random](https://codepen.io/editor/smashingmag/pen/01a15e92-c117-729f-9844-ddf19fc1fc96)
+- [Starfield with CSS random](https://codepen.io/jdatapple/pen/YPyELeV?editors=1100)
+- [Carousel with CSS sibling index](https://codepen.io/cbolson/pen/OPyvEaE)
+- [CSS Scroll animation](https://codepen.io/argyleink/pen/QwwdjJq)
