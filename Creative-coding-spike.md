@@ -45,6 +45,17 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 - Deze spike wordt met de RAPPE principes opgebouwd
 - Aan de hand van [conceptroulette.fdnd.nl](https://conceptroulette.fdnd.nl)
 
+**🛠️ Opdracht 1 - Onderzoek CSS features uit 2026 (60 min)**
+
+- Ga naar [baseline checker](https://modern-css.com/whats-new/baseline/) en bekijk de lijst met features die in 2026 zijn uitgekomen. Schrijf drie die je interessant vindt op het bord.
+- Ga in een codepen een klein experiment maken met elk van die css features, iets kleins om even uit te proberen.
+- Dit ga je laten zien aan een mede student diens naam begint met de letter waar jouw naam mee eindigt.
+
+**🛠️ Opdracht 2 - Voorbereiden inspiratie les **
+
+- We hebben woensdag een inspiratie les verzorgd door [Niels Leenheer](https://nielsleenheer.com/). 
+- Ga eens op zoek naar wie Niels Leenheer is en bereid vragen voor voor woensdag.
+
 #### Spike 3: Functional user delight
 
 - In lijn met de huisstijl van de opdrachtgever, vrij in techniek
