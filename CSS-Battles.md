@@ -83,7 +83,7 @@ _💡 ProTip: Oefen tussendoor!!_
 
 ## Scoreboard 💯
 
-| # | Naam | Gemiddelde | Battles | 30-11-2026 | 02-12-2026 | 04-12-2026 |
+| # | Naam | Gemiddelde | Battles | 30-11-2026 ([2](https://cssbattle.dev/play/2)) | 02-12-2026([76](https://cssbattle.dev/play/76)) | 04-12-2026([130](https://cssbattle.dev/play/130)) |
 |--:|------|-----------:|--------:|-----:|-----:|-----:|
 | 1 | Sieuwke Sheta | 98.4 | 3 | 99.9 | 95.3 | 99.9 |
 | 2 | Jasin Ahmed | 97.2 | 3 | 100 | 92.6 | 99 |
