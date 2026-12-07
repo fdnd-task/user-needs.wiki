@@ -48,7 +48,7 @@ Elke week ontwerp en maak je een creatieve oplossing, welke je op vrijdag gaat t
 **🛠️ Opdracht 1 - Onderzoek CSS features uit 2026 (60 min)**
 
 - Ga naar [baseline checker](https://modern-css.com/whats-new/baseline/) en bekijk de lijst met features die in 2026 zijn uitgekomen. Schrijf drie die je interessant vindt op het bord.
-- Ga in een codepen een klein experiment maken met elk van die css features, iets kleins om even uit te proberen.
+- Maak in je learning journal een klein experiment met elk van die css features, iets kleins om even uit te proberen.
 - Dit ga je laten zien aan een mede student diens naam begint met de letter waar jouw naam mee eindigt.
 
 **🛠️ Opdracht 2 - Voorbereiden inspiratie les**
