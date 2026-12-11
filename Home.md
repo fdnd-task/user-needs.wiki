@@ -12,6 +12,7 @@ Deze leertaak hoort bij sprint 17 User Needs. Dit is een leertaak die je in een 
 - [Woensdag workshops](https://github.com/fdnd-task/user-needs/wiki/Woensdag-workshops)
 - [Code/Design review spike één](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-1)
 - [Code/Design review spike twee](https://github.com/fdnd-task/user-needs/wiki/Creative-spike-review-2)
+- [Creative coding spike 3](https://github.com/fdnd-task/user-needs/wiki/Creative-Coding-Spike-3)
 - [Wrap-up](https://github.com/fdnd-task/user-needs/wiki/Wrap-up)
 - [Retrospect](https://github.com/fdnd-task/user-needs/wiki/Retrospect)
 
