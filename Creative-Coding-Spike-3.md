@@ -28,11 +28,7 @@ Vouw een A3 blad in 8 vakjes. Individueel schets je in 8 keer 1 minuut 8 ideeën
 
 Bespreek de ideeën die hieruit zijn gekomen met je team. 
 
-**🛠️ Opdracht 4 - Van veel ideeën naar 6 (10 min)**
-
-Hang alle schetsen van Crazy 8's naast elkaar op. Iedereen zet een streepje, zonder vooraf te overleggen, bij de ideeën die jou het meest aanspreken. Tel de stemmen - de 6 ideeën met de meeste stickers gaan door.
-
-**🛠️ Opdracht 5 - Van 6 naar 3 (10 min)**
+**🛠️ Opdracht 4 - Van 6 naar 3 (10 min)**
 
 Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier toe. Plot met het team alle varianten erop en bespreek samen welke drie het dichtst bij rechtsboven zitten. Dit mag, anders dan bij de dot voting hierboven, wel een echt gesprek zijn - dit is de keuze waar jullie mee gaan bouwen. Een voorbeeld:
 
@@ -54,7 +50,7 @@ Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier 
 ```
 
 
-**🛠️ Opdracht 6 - Variaties maken (15-20 min)**
+**🛠️ Opdracht 5 - Variaties maken (15-20 min)**
 
 Verdeel de 3 ideeën over het team, maak per idee een morphological chart. Zet per idee de dimensies neer die kunnen veranderen - bijvoorbeeld event (hover, klik, scroll, laden), feedback (visueel, geluid, trilling), duur (direct of met speelse vertraging) en stijl (subtiel of uitbundig) - en combineer per idee een paar andere waardes tot nieuwe varianten. Dit is een voorbeeld van een morphological chart:
 
@@ -68,11 +64,11 @@ Verdeel de 3 ideeën over het team, maak per idee een morphological chart. Zet p
 - **Idee A** (dikgedrukt): een laadscherm met grappige, wisselende teksten die steeds sneller gaan naarmate het laden langer duurt, op de merk-eigen manier.
 - *Idee B* (cursief): een vrolijke, cartooneske laad-animatie die meteen verschijnt zodra iemand de site voor het eerst bezoekt.
 
-**🛠️ Opdracht 7 - User story & breakdown schets (15-20 min)**
+**🛠️ Opdracht 6 - User story & breakdown schets (15-20 min)**
 
 Schrijf voor elk van de drie overgebleven ideeën een user story, geschreven vanuit de persona van opdracht 1: "Als [naam persona] wil ik ..., zodat ...". Maak er een breakdown schets bij - welke elementen, welke interactie-triggers, welke staat verandert er wanneer. Schrijf dit zo op dat een teamgenoot, die het idee nog niet kent, ermee aan de slag kan zonder dat jij erbij hoeft te zijn.
 
-**🛠️ Opdracht 8 - Aan de slag**
+**🛠️ Opdracht 7 - Aan de slag**
 
 Verdeel de ideeen over het team en ga aan de slag!
 
