@@ -6,23 +6,6 @@ Ontwerp en maak creatieve oplossingen voor je project.
 
 Je hebt de afgelopen twee weken geëxperimenteerd met de meest gekke dingen in JS en CSS. Deze week gaan we de opgedane kennis inzetten om een functionele user delight toe te voegen aan je project. Ieder teamlid gaat één user delight toevoegen aan het project.
 
-## Werkwijze
-
-We gaan onderzoeken wat voor user delight je zou kunnen toevoegen aan het project, hoe je variaties kan maken op dit idee, en hoe je een snelle validatie kan doen of dit "goed" zou werken.
-
-## Aanpak
-
-- Persona maken, kort krachtig  op het bord, teken de persona, geef het een naam, waarom gebruikt deze persona jouw project
-- Hot potato oefening met twee teams - heldere vraag: Roep een user delight idee op voor je project - 5 minuutjes
-- Crazy 8's - 12 minuten
-- Bespreken met het team, daar haal je 6 ideeen uit
-- Dan daar weer variaties op maken
-- Daar drie van uitkiezen
-- Schrijf dan een user story voor je teamgenoot uit voor dat idee, maak er een breakdown schets bij
-- Ga aan de slag
-
-Deze workshop staat in het teken van user delight: een laag toevoegen aan je project die niet per se nodig is, maar wel een glimlach oplevert. Jullie gaan in dit uur tot anderhalf uur van een los idee naar een concreet, overdraagbaar concept dat een teamgenoot kan gaan bouwen.
-
 ### Aanpak
 
 Jullie doorlopen vandaag een vaste flow: eerst breed verzinnen, dan steeds scherper kiezen, en aan het eind zo concreet maken dat iemand anders ermee aan de slag kan. In de eerste paar oefeningen gaan jullie ideeën verkennen, geen enkel idee is slecht of niet mogelijk. 
