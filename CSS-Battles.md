@@ -83,42 +83,42 @@ _💡 ProTip: Oefen tussendoor!!_
 
 ## Scoreboard 💯
 
-| # | Naam | Gemiddelde | Battles | 30-11 ([2](https://cssbattle.dev/play/2)) | 02-12 ([76](https://cssbattle.dev/play/76)) | 04-12 ([130](https://cssbattle.dev/play/130)) | 07-12 ([204](https://cssbattle.dev/play/204)) |
-|--:|------|-----------:|--------:|-----:|-----:|-----:|-----:|
-| 1 | Sieuwke Sheta | 98.7 | 4 | 99.9 | 95.3 | 99.9 | 99.5 |
-| 2 | Maarten te Poele | 97.3 | 4 | 100 | 89.7 | 99.9 | 99.6 |
-| 3 | Tin Nguyen | 97.2 | 4 | 98.5 | 95.3 | 97 | 97.9 |
-| 4 | Kate Jadi | 95.4 | 4 | 99.2 | 91.2 | 93.3 | 97.7 |
-| 5 | Jasin Ahmed | 94.7 | 4 | 100 | 92.6 | 99 | 87.2 |
-| 6 | Rowan van Laar | 94.4 | 4 | 100 | 81 | 99 | 97.7 |
-| 7 | Inez El Azzouzi | 92.9 | 4 | 91.7 | 96.4 | 93.9 | 89.7 |
-| 8 | Yassine Akka | 92.3 | 4 | 96.3 | 84.4 | 95.6 | 93 |
-| 9 | Tom Zuidervaart | 91.3 | 4 | 83.3 | 92.1 | 90.5 | 99.3 |
-| 10 | Mohamed el Ibrahymy | 90.9 | 4 | 85.5 | 90.3 | 94.3 | 93.6 |
-| 11 | Semih Demir | 89.3 | 4 | 86 | 85.9 | 90.1 | 95.1 |
-| 12 | Oumaima el Fakir | 87.9 | 4 | 97.4 | 76.6 | 91.3 | 86.4 |
-| 13 | Tjeerd Wokke | 87.3 | 4 | 53 | 99.3 | 98.8 | 98.2 |
-| 14 | Seb Bastiaans | 86.5 | 4 | 85.7 | 73.7 | 87.7 | 98.8 |
-| 15 | Angel Blom | 82.1 | 4 | 95.2 | 66 | 84.8 | 82.3 |
-| 16 | Khitam Bakkali Nebkhout | 80.6 | 4 | 83.9 | 77.1 | 82.5 | 79 |
-| 17 | Isaac Eswarapatham | 72.3 | 3 | 100 | 96.3 | 0 | 93 |
-| 18 | Mathijs Nijhoff | 72.2 | 3 | 99 | 96.2 | 0 | 93.4 |
-| 19 | Lynn van den Bosch | 70.6 | 4 | 24.2 | 76.7 | 94.1 | 87.2 |
-| 20 | Julian Davelaar | 68.1 | 3 | 0 | 83.9 | 93.5 | 94.9 |
-| 21 | Chama Elabhar | 67.8 | 3 | 98.4 | 73.7 | 99 | 0 |
-| 22 | Kayleigh van der Ham | 66.9 | 3 | 91.7 | 78.8 | 0 | 97 |
-| 23 | Akiko Schermer | 44.7 | 3 | 8.97 | 83.6 | 0 | 86.4 |
-| 24 | Bronx Postma | 44.5 | 2 | 89.7 | 88.2 | 0 | 0 |
-| 25 | Thomas Seisveld | 44.3 | 2 | 91 | 86 | 0 | 0 |
-| 26 | Kevin van Norden | 44.1 | 2 | 0 | 77.2 | 99.2 | 0 |
-| 27 | Nadira Ben Salah | 43.5 | 2 | 86.1 | 88 | 0 | 0 |
-| 28 | Sven van Dijk | 42.5 | 2 | 0 | 76 | 0 | 94 |
-| 29 | Mete Sarıgüney | 41.7 | 2 | 86 | 0 | 80.8 | 0 |
-| 30 | Jadon Tjon | 41.4 | 2 | 0 | 0 | 90.2 | 75.2 |
-| 31 | Ahlam Adda | 41.2 | 2 | 84.1 | 0 | 80.8 | 0 |
-| 32 | Roxy Fokker | 37.3 | 2 | 99 | 50.3 | 0 | 0 |
-| 33 | Suus ten Voorde | 23.9 | 1 | 95.7 | 0 | 0 | 0 |
-| 34 | Heba Handouka | 22.4 | 1 | 89.7 | 0 | 0 | 0 |
-| 35 | Gijs Nagtegaal | 21.5 | 1 | 0 | 0 | 0 | 85.8 |
-| 36 | Emre Bahar | 19.9 | 2 | 1.8 | 0 | 0 | 77.7 |
-| 37 | Luka Dujakovic | 0 | 0 | 0 | 0 | 0 | 0 |
+| # | Naam | Gemiddelde | Battles | 30-11 ([2](https://cssbattle.dev/play/2)) | 02-12 ([76](https://cssbattle.dev/play/76)) | 04-12 ([130](https://cssbattle.dev/play/130)) | 07-12 ([204](https://cssbattle.dev/play/204)) | 09-12 | 11-12 ([124](https://cssbattle.dev/play/124)) |
+|--:|------|-----------:|--------:|-----:|-----:|-----:|-----:|-----:|-----:|
+| 1 | Maarten te Poele | 97.4 | 6 | 100 | 89.7 | 99.9 | 99.6 | 97.7 | 97.7 |
+| 2 | Sieuwke Sheta | 96.6 | 6 | 99.9 | 95.3 | 99.9 | 99.5 | 86.8 | 98.3 |
+| 3 | Kate Jadi | 95.6 | 6 | 99.2 | 91.2 | 93.3 | 97.7 | 96.2 | 95.9 |
+| 4 | Rowan van Laar | 94.9 | 6 | 100 | 81 | 99 | 97.7 | 93.9 | 97.8 |
+| 5 | Yassine Akka | 93.5 | 6 | 96.3 | 84.4 | 95.6 | 93 | 95.7 | 95.8 |
+| 6 | Seb Bastiaans | 89.7 | 6 | 85.7 | 73.7 | 87.7 | 98.8 | 95.9 | 96.3 |
+| 7 | Tin Nguyen | 81.1 | 5 | 98.5 | 95.3 | 97 | 97.9 | 0 | 97.7 |
+| 8 | Isaac Eswarapatham | 81 | 5 | 100 | 96.3 | 0 | 93 | 99.7 | 96.9 |
+| 9 | Jasin Ahmed | 78 | 5 | 100 | 92.6 | 99 | 87.2 | 89.1 | 0 |
+| 10 | Julian Davelaar | 76.9 | 5 | 0 | 83.9 | 93.5 | 94.9 | 95.5 | 93.4 |
+| 11 | Kayleigh van der Ham | 76.6 | 5 | 91.7 | 78.8 | 0 | 97 | 95.9 | 96.1 |
+| 12 | Inez El Azzouzi | 76.2 | 5 | 91.7 | 96.4 | 93.9 | 89.7 | 85.6 | 0 |
+| 13 | Mohamed el Ibrahymy | 76.1 | 5 | 85.5 | 90.3 | 94.3 | 93.6 | 92.8 | 0 |
+| 13 | Tom Zuidervaart | 76.1 | 5 | 83.3 | 92.1 | 90.5 | 99.3 | 91.3 | 0 |
+| 15 | Semih Demir | 75.5 | 5 | 86 | 85.9 | 90.1 | 95.1 | 96.1 | 0 |
+| 16 | Oumaima el Fakir | 74.5 | 5 | 97.4 | 76.6 | 91.3 | 86.4 | 95.1 | 0 |
+| 16 | Tjeerd Wokke | 74.5 | 5 | 53 | 99.3 | 98.8 | 98.2 | 97.4 | 0 |
+| 18 | Khitam Bakkali Nebkhout | 68.8 | 5 | 83.9 | 77.1 | 82.5 | 79 | 90.5 | 0 |
+| 19 | Mathijs Nijhoff | 64.4 | 4 | 99 | 96.2 | 0 | 93.4 | 97.7 | 0 |
+| 20 | Lynn van den Bosch | 63 | 5 | 24.2 | 76.7 | 94.1 | 87.2 | 95.6 | 0 |
+| 21 | Chama Elabhar | 57.4 | 4 | 98.4 | 73.7 | 99 | 0 | 73.1 | 0 |
+| 22 | Angel Blom | 54.7 | 4 | 95.2 | 66 | 84.8 | 82.3 | 0 | 0 |
+| 23 | Mete Sarıgüney | 54.4 | 4 | 86 | 0 | 80.8 | 0 | 92.9 | 66.9 |
+| 24 | Thomas Seisveld | 44.7 | 3 | 91 | 86 | 0 | 0 | 91.3 | 0 |
+| 25 | Gijs Nagtegaal | 44.5 | 3 | 0 | 0 | 0 | 85.8 | 83.8 | 97.3 |
+| 26 | Sven van Dijk | 43.7 | 3 | 0 | 76 | 0 | 94 | 92 | 0 |
+| 27 | Jadon Tjon | 42.7 | 3 | 0 | 0 | 90.2 | 75.2 | 91 | 0 |
+| 28 | Akiko Schermer | 29.8 | 3 | 8.97 | 83.6 | 0 | 86.4 | 0 | 0 |
+| 29 | Bronx Postma | 29.7 | 2 | 89.7 | 88.2 | 0 | 0 | 0 | 0 |
+| 30 | Kevin van Norden | 29.4 | 2 | 0 | 77.2 | 99.2 | 0 | 0 | 0 |
+| 31 | Nadira Ben Salah | 29 | 2 | 86.1 | 88 | 0 | 0 | 0 | 0 |
+| 32 | Ahlam Adda | 27.5 | 2 | 84.1 | 0 | 80.8 | 0 | 0 | 0 |
+| 33 | Roxy Fokker | 24.9 | 2 | 99 | 50.3 | 0 | 0 | 0 | 0 |
+| 34 | Suus ten Voorde | 16 | 1 | 95.7 | 0 | 0 | 0 | 0 | 0 |
+| 35 | Luka Dujakovic | 15.2 | 1 | 0 | 0 | 0 | 0 | 90.9 | 0 |
+| 36 | Heba Handouka | 15 | 1 | 89.7 | 0 | 0 | 0 | 0 | 0 |
+| 37 | Emre Bahar | 13.3 | 2 | 1.8 | 0 | 0 | 77.7 | 0 | 0 |
