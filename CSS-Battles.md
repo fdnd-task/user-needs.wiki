@@ -83,7 +83,7 @@ _💡 ProTip: Oefen tussendoor!!_
 
 ## Scoreboard 💯
 
-| # | Naam | Gemiddelde | Battles | 30-11 ([2](https://cssbattle.dev/play/2)) | 02-12 ([76](https://cssbattle.dev/play/76)) | 04-12 ([130](https://cssbattle.dev/play/130)) | 07-12 ([204](https://cssbattle.dev/play/204)) | 09-12 | 11-12 ([124](https://cssbattle.dev/play/124)) |
+| # | Naam | Gemiddelde | Battles | 30-11 ([2](https://cssbattle.dev/play/2)) | 02-12 ([76](https://cssbattle.dev/play/76)) | 04-12 ([130](https://cssbattle.dev/play/130)) | 07-12 ([204](https://cssbattle.dev/play/204)) | 09-12 ([42](https://cssbattle.dev/play/42)) | 11-12 ([124](https://cssbattle.dev/play/124)) |
 |--:|------|-----------:|--------:|-----:|-----:|-----:|-----:|-----:|-----:|
 | 1 | Maarten te Poele | 97.4 | 6 | 100 | 89.7 | 99.9 | 99.6 | 97.7 | 97.7 |
 | 2 | Sieuwke Sheta | 96.6 | 6 | 99.9 | 95.3 | 99.9 | 99.5 | 86.8 | 98.3 |
@@ -122,3 +122,4 @@ _💡 ProTip: Oefen tussendoor!!_
 | 35 | Luka Dujakovic | 15.2 | 1 | 0 | 0 | 0 | 0 | 90.9 | 0 |
 | 36 | Heba Handouka | 15 | 1 | 89.7 | 0 | 0 | 0 | 0 | 0 |
 | 37 | Emre Bahar | 13.3 | 2 | 1.8 | 0 | 0 | 77.7 | 0 | 0 |
+
