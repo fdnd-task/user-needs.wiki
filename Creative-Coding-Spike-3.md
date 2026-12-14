@@ -30,7 +30,7 @@ Bespreek de ideeën die hieruit zijn gekomen met je team.
 
 **🛠️ Opdracht 4 - Plotten (10 min)**
 
-Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier toe. Plot met het team alle varianten erop en bespreek samen welke drie het dichtst bij rechtsboven zitten. Dit mag, anders dan bij de dot voting hierboven, wel een echt gesprek zijn - dit is de keuze waar jullie mee gaan bouwen. Een voorbeeld:
+Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier toe. Plot met het team alle ideeen uit de Crazy 8's erop en bespreek samen welke drie het dichtst bij rechtsboven zitten. Dit mag wel een echt gesprek zijn - dit is de keuze waar jullie mee gaan bouwen. Een voorbeeld, waarbij je de op het bord de ideeën mag uitschrijven ipv nummers gebruiken.
 
 ```
                      PLEZIER 
@@ -52,7 +52,7 @@ Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier 
 
 **🛠️ Opdracht 5 - Variaties maken (15-20 min)**
 
-Verdeel de 3 ideeën over het team, maak per idee een morphological chart. Zet per idee de dimensies neer die kunnen veranderen - bijvoorbeeld event (hover, klik, scroll, laden), feedback (visueel, geluid, trilling), duur (direct of met speelse vertraging) en stijl (subtiel of uitbundig) - en combineer per idee een paar andere waardes tot nieuwe varianten. Dit is een voorbeeld van een morphological chart:
+Neem drie ideeën die uit de plot oefening komen. Verdeel de 3 ideeën over het team, maak per idee een morphological chart. Zet per idee de dimensies neer die kunnen veranderen - bijvoorbeeld event (hover, klik, scroll, laden), feedback (visueel, geluid, trilling), duur (direct of met speelse vertraging) en stijl (subtiel of uitbundig) - en combineer per idee een paar andere waardes tot nieuwe varianten. Dit is een voorbeeld van een morphological chart:
 
 | Dimensie | Optie 1 | Optie 2 | Optie 3 |
 |---|---|---|---|
