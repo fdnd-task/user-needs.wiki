@@ -12,7 +12,15 @@ Jullie doorlopen vandaag een vaste flow: eerst breed verzinnen, dan steeds scher
 
 **🛠️ Opdracht 1 - Persona-schets (10 min)**
 
-Maak als team in 10 minuten een snelle persona op het bord: een naam, een simpele schets (stickfiguurtje mag) en twee zinnen - wie is dit en waarom gebruikt die jullie project, wat vind deze persoon belangrijk. Eén teamlid tekent, de rest roept mee. Voeg er een derde zinnetje aan toe: wat zou deze persoon stiekem leuk vinden? Dat zinnetje gebruiken jullie zo bij Hot Potato, en aan het eind weer bij de user story.
+Maak als team in 10 minuten een snelle "persona" op het bord: 
+
+- een naam, 
+- een simpele schets (stickfiguurtje mag) 
+- Wat vind [naam] belangrijk op de website/platform
+- Wat doet [naam] op de website/platform
+- Wat vind [naam] leuk? 
+
+Eén teamlid tekent, de rest roept mee.
 
 **🛠️ Opdracht 2 - Hot Potato (15 minuten)**
 
