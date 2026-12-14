@@ -64,6 +64,8 @@ Neem drie ideeën die uit de plot oefening komen. Verdeel de 3 ideeën over het 
 - **Idee A** (dikgedrukt): een laadscherm met grappige, wisselende teksten die steeds sneller gaan naarmate het laden langer duurt, op de merk-eigen manier.
 - *Idee B* (cursief): een vrolijke, cartooneske laad-animatie die meteen verschijnt zodra iemand de site voor het eerst bezoekt.
 
+Vind je het lastig kijk dan eens deze [video](ttps://www.bobvanvliet.nl/h5p/morfologische-kaart/).
+
 **🛠️ Opdracht 6 - User story & breakdown schets (15-20 min)**
 
 Schrijf voor elk van de drie overgebleven ideeën een user story, geschreven vanuit de persona van opdracht 1: "Als [naam persona] wil ik ..., zodat ...". Maak er een breakdown schets bij - welke elementen, welke interactie-triggers, welke staat verandert er wanneer. Schrijf dit zo op dat een teamgenoot, die het idee nog niet kent, ermee aan de slag kan zonder dat jij erbij hoeft te zijn.
@@ -71,6 +73,10 @@ Schrijf voor elk van de drie overgebleven ideeën een user story, geschreven van
 **🛠️ Opdracht 7 - Aan de slag**
 
 Verdeel de ideeen over het team en ga aan de slag!
+
+#### Extra Bronnen
+
+- [Morphological chart](https://www.bobvanvliet.nl/ontwerpmethoden/morfologische-kaart/)
 
 #### Creative coding inspiratie:
 
