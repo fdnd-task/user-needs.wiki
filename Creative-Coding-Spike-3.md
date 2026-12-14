@@ -28,7 +28,7 @@ Vouw een A3 blad in 8 vakjes. Individueel schets je in 8 keer 1 minuut 8 ideeën
 
 Bespreek de ideeën die hieruit zijn gekomen met je team. 
 
-**🛠️ Opdracht 4 - Van 6 naar 3 (10 min)**
+**🛠️ Opdracht 4 - Plotten (10 min)**
 
 Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier toe. Plot met het team alle varianten erop en bespreek samen welke drie het dichtst bij rechtsboven zitten. Dit mag, anders dan bij de dot voting hierboven, wel een echt gesprek zijn - dit is de keuze waar jullie mee gaan bouwen. Een voorbeeld:
 
