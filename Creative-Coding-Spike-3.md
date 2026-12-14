@@ -64,7 +64,7 @@ Neem drie ideeën die uit de plot oefening komen. Verdeel de 3 ideeën over het 
 - **Idee A** (dikgedrukt): een laadscherm met grappige, wisselende teksten die steeds sneller gaan naarmate het laden langer duurt, op de merk-eigen manier.
 - *Idee B* (cursief): een vrolijke, cartooneske laad-animatie die meteen verschijnt zodra iemand de site voor het eerst bezoekt.
 
-Vind je het lastig kijk dan eens deze [video](ttps://www.bobvanvliet.nl/h5p/morfologische-kaart/).
+Vind je het lastig kijk dan eens deze [video](https://www.bobvanvliet.nl/h5p/morfologische-kaart/).
 
 **🛠️ Opdracht 6 - User story & breakdown schets (15-20 min)**
 
