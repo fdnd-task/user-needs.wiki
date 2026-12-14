@@ -58,21 +58,12 @@ Teken twee assen: horizontaal nuttig voor de gebruiker, verticaal voegt plezier 
 ```
 
 
-**🛠️ Opdracht 5 - Variaties maken (15-20 min)**
+**🛠️ Opdracht 5 - Flowing (15-20 min)**
 
-Neem drie ideeën die uit de plot oefening komen. Verdeel de 3 ideeën over het team, maak per idee een morphological chart. Zet per idee de dimensies neer die kunnen veranderen - bijvoorbeeld event (hover, klik, scroll, laden), feedback (visueel, geluid, trilling), duur (direct of met speelse vertraging) en stijl (subtiel of uitbundig) - en combineer per idee een paar andere waardes tot nieuwe varianten. Dit is een voorbeeld van een morphological chart:
+Neem drie ideeën die uit de plot oefening komen. Elk teamlid pakt een nieuwe A3, vouw deze in drie stroken (verticaal). Eén A3 is voor idee 1, één voor idee 2 en eentje voor idee 3. Zodra de timer gaat ga je in 5 minuten een flow tekenen voor het idee. Gaat de timer af vouw je de A3 over jouw flow heen en geef je het papier door aan de ander (deze mag niet kijken naar de eerdere flows). Zo heb je zometeen drie flows voor de drie ideeën.
 
-| Dimensie | Optie 1 | Optie 2 | Optie 3 |
-|---|---|---|---|
-| Trigger | Bij laden van data | **Bij wachten op server** | *Bij eerste bezoek* |
-| Feedback | *Draaiende animatie* | **Wisselende tekstjes** | Opbouwende voortgangsbalk |
-| Duur / tempo | *Direct zichtbaar* | **Versnelt naarmate je wacht** | Blijft constant |
-| Stijl | Minimalistisch | *Speels / cartoonesk* | **Merk-eigen humor** |
+Bespreek met elkaar de flows die zijn bedacht voor de ideeën en kies voor elk idee de beste flow. Deze neem je mee naar opdracht 6.
 
-- **Idee A** (dikgedrukt): een laadscherm met grappige, wisselende teksten die steeds sneller gaan naarmate het laden langer duurt, op de merk-eigen manier.
-- *Idee B* (cursief): een vrolijke, cartooneske laad-animatie die meteen verschijnt zodra iemand de site voor het eerst bezoekt.
-
-Vind je het lastig kijk dan eens deze [video](https://www.bobvanvliet.nl/h5p/morfologische-kaart/).
 
 **🛠️ Opdracht 6 - User story & breakdown schets (15-20 min)**
 
