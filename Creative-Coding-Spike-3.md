@@ -73,10 +73,6 @@ Schrijf voor elk van de drie overgebleven ideeën een user story, geschreven van
 
 Verdeel de ideeen over het team en ga aan de slag!
 
-#### Extra Bronnen
-
-- [Morphological chart](https://www.bobvanvliet.nl/ontwerpmethoden/morfologische-kaart/)
-
 #### Creative coding inspiratie:
 
 - [Pinterest](https://www.pinterest.com/)
