@@ -34,7 +34,7 @@ Tijdens het end term assessment beoordelen we het niveau dat we verwachten in se
 
 - Je toont aan te kunnen reflecteren
 - Je bewijst dat je het niveau van semester 3 hebt behaald
-- De bewijslast is navolgbaar, de hva bewaard je assessments voor een aantal jaar
+- De bewijslast is navolgbaar, de HVA bewaard je assessments voor een aantal jaar
 
 > Denk bijv. bij 3.1.1 aan een screenshot van je projectboard, bij 3.4.1 aan links naar voorbeelden van code, bij 3.2.2 naar pull requests waar jij feedback hebt gegeven en hebt ontvangen, bij 3.5.1 aan een learning journal waar je bij hebt gehouden welke ontwikkelingen jij hebt gevolgd met links naar de bronnen.
 
