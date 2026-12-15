@@ -6,39 +6,44 @@ Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op o
 
 ### Aanpak
 
+We gaan vandaag even terugblikken, vooruitblikken en aan de slag met de kwaliteit van de code van je project.
+
+## Terugblikken
+
 Lees de [oplevering lijst](https://github.com/fdnd-task/choices-choices-the-tech-stack/wiki/Wrap%E2%80%90up#oplevering) nog eens door die we in sprint 16 met elkaar geupdate hebben. Vandaag gaan we aan de slag met het voorbereiden op de laatste sprint. 
 
-👉 Let op, je bent zelf verantwoordelijk dat je bewijslast in portflow zet en koppelt aan de juiste indicatoren.
+Morgen heb je de sprint review, neem nu een half uur om die even voor te bereiden.
+
+## Vooruitkijken naar de Release candidate
+
+We gaan vooruitkijken naar wat jullie te wachten staat in sprint 18. De laatste sprint voordat jullie op stage/ andere AD / Agency  gaan. 
+
+### Sprint 18: Release candidate
+
+In sprint 18 werken we naar een oplevering van je project. Het gaat óf naar productie óf je levert het zo op dat het volgende team er met gemak mee door kan gaan. 
+
+Lees https://github.com/fdnd-task/release-candidate/wiki en [https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance](https://github.com/fdnd-task/release-candidate/wiki/Quality-assurance) door. Maak issues aan van onderdelen die je nog te doen staan in sprint 18. Heb je vragen, schrijf die op het bord. We gaan ze samen doornemen. 
+
+### Refinement & retrospect
+
+Omdat we vrijdag het "End of the year event" hebben is er geen refinement en retrospect. Deze gaan jullie zelf verzorgen. Neem de feedback van de sprint review en de issues die je zojuist gemaakt hebt voor sprint 18 mee in deze refinement. De retrospect kunnen jullie zelf verzorgen met een [retromat format](https://retromat.org/en/). 
+
+### End term assessment
+
+Tijdens het end term assessment beoordelen we het niveau dat we verwachten in semester 3 op de [15 indicatoren](https://niveaumatrix.fdnd.nl/). We verwachten per indicator 1 stuk bewijslast, dus niet meerdere entries in portflow 1(!) per indicator. We verwachten per stuk bewijslast een STARR, screenshots en links. Met als doel:
+
+- Je toont aan te kunnen reflecteren
+- Je bewijst dat je het niveau van semester 3 hebt behaald
+- De bewijslast is navolgbaar, de hva bewaard je assessments voor een aantal jaar
+
+> Denk bijv. bij 3.1.1 aan een screenshot van je projectboard, bij 3.4.1 aan links naar voorbeelden van code, bij 3.2.2 naar pull requests waar jij feedback hebt gegeven en hebt ontvangen, bij 3.5.1 aan een learning journal waar je bij hebt gehouden welke ontwikkelingen jij hebt gevolgd met links naar de bronnen.
+
+👉 ❗️ Let op, als je een portflow oplevert met alleen linkjes en 1 alinea tekst als bewijslast zullen we geen gesprek met je aangaan. 
+
+### Agency
+
+In sprint 18 zullen we sollicitatie rondes starten voor de FDND Agency. De FDND agency verwacht veel zelfstandigheid, hou hier rekening mee. We raden iedereen aan om een stage te zoeken. De sollicitaties zien er als volgt uit, we kijken naar je portfolio, checken je mate van zelfstandigheid en hebben een gesprek of je een goede match zou zijn voor de FDND agency. Bereid deze dus goed voor als je in aanmerking voor de FDND Agency wilt komen. 
 
 ## Quality assurance
 
 Joost, Krijn en Dorien gaan jullie reviewen als senior developers. Laat je project zien en ontvang waardevolle feedback. 
-
-
-<!--
-### Final sprint
-
-1. Retrospective
-2. Refinement
-
-### Retrospective
-
-**🛠️ Opdracht 1**  
-
-Doe een retrospective met een format van retromat.
-
-### Refinement
-
-Doe met je team een refinement op de gehele backlog. Lees voordat je dit doet de lijst van [quality assurance](https://github.com/fdnd-task/release-candidate/blob/main/docs/quality-assurance.md) van Sprint 18 door, en maak stories waar nodig. 
-
-**🛠️ Opdracht 2** 
-
-- Ruim de backlog op
-- Zet het op prioriteit
-- Maak user stories die nog missen (ook bijvoorbeeld aan de hand van het werk van eerstejaarsstudenten. Wat moet mee naar de release candidate?)
-- Poker plan de stories bovenin de backlog
-
-Kortom zet de backlog zo ver mogelijk klaar voor de sprintplanning van S18.
-
-
--->
