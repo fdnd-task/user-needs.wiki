@@ -1,6 +1,10 @@
 # User needs - Creative Coding
 
-## WRAP-UP 
+## Verassing! Een extra workshop creative coding
+
+Daarna gaan jullie aan de slag met het voorbereiden van de sprint review. 
+
+## Wrap-up
 
 Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op orde brengen, sprint review voorbereiden.
 
