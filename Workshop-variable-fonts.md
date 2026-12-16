@@ -56,7 +56,7 @@ h1 {
 }
 ```
 
-Bekijk de codepen op: <a rel="noopener" href="https://codepen.io/editor/shooft/pen/019f5696-7ac7-748e-a982-002261372071">
+Bekijk de codepen op <a rel="noopener" href="https://codepen.io/editor/shooft/pen/019f5696-7ac7-748e-a982-002261372071">
   HWIVI - deep dive - css dive - variabel font</a> by Sanne (<a rel="noopener" href="https://codepen.io/shooft">@shooft</a>)
 
 ## Variabele fonts vinden
@@ -97,6 +97,8 @@ h1 {
   font-variation-settings: "EDPT" 200, "EHLT" 25;
 }
 ```
+
+[Bekijk de codepen](https://codepen.io/editor/shooft/pen/019f6fc5-1953-74fb-b49d-9790f4f46b6b)
 
 ## Oefening 1 - var fonts
 
