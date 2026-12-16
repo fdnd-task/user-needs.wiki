@@ -188,7 +188,7 @@ h1 {
 Een gestapelde transition is een transition waarbij de letters van een woord een voor een veranderen, steeds met een kleine tussenpoos. Dit kan natuurlijk ook met woorden of andere elementen op je website.
 
 ### Spannify
-Om de transition van de letters in een woord te kunnen stapelen, zet je elke letter in een <span>. Dit wordt ook wel spannify-en genoemd:
+Om de transition van de letters in een woord te kunnen stapelen, zet je elke letter in een `<span>`. Dit wordt ook wel spannify-en genoemd:
 
 ```html
 <h1>
@@ -216,7 +216,7 @@ h1:hover {
 }
 ```
 
-Op deze manier verloopt de transition voor elke <span> nog op hetzelfde moment. Door elke <span> een iets grotere transition-delay te geven, kun je de transitions na elkaar laten starten:
+Op deze manier verloopt de transition voor elke `<span>` nog op hetzelfde moment. Door elke `<span>` een iets grotere transition-delay te geven, kun je de transitions na elkaar laten starten:
 
 ```css
 h1 {
@@ -247,9 +247,9 @@ h1:hover {
 [Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a11349-8108-73eb-84b0-de19641f41fb)
 
 ### Sibling-index()
-Elke <span> handmatig een eigen transition-delay geven werkt prima, maar is wel bewerkelijk. Bovendien moet je je code aanpassen als er letters bijkomen of verdwijnen.
+Elke `<span>` handmatig een eigen transition-delay geven werkt prima, maar is wel bewerkelijk. Bovendien moet je je code aanpassen als er letters bijkomen of verdwijnen.
 
-Om een transition-delay te maken die zich automatisch aanpast aan het aantal letters, kun je sibling-index() gebruiken. De sibling-index() van een element geeft aan het hoeveelste kind van de parent het element is. Voor de eerste <span> is de sibling-index() 1, voor de tweede <span> 2, enzovoort.
+Om een transition-delay te maken die zich automatisch aanpast aan het aantal letters, kun je sibling-index() gebruiken. De sibling-index() van een element geeft aan het hoeveelste kind van de parent het element is. Voor de eerste `<span>` is de sibling-index() 1, voor de tweede `<span>` 2, enzovoort.
 
 Met calc() - van calculate - kun je voor de transition-delay een berekening maken waarin je de sibling-index() vermenigvuldigt met een korte tijd:
 
@@ -257,7 +257,7 @@ Met calc() - van calculate - kun je voor de transition-delay een berekening make
 transition-delay:calc( sibling-index() * .5s );
 ```
 
-Op deze manier wordt de transition-delay voor de eerste <span> .5s, voor de tweede <span> 1s, voor de derde <span> 1.5s, enzovoort. Als er letters bijkomen of verdwijnen blijft de berekening werken zonder dat je iets hoeft aan te passen.
+Op deze manier wordt de transition-delay voor de eerste `<span>` .5s, voor de tweede `<span>` 1s, voor de derde `<span>` 1.5s, enzovoort. Als er letters bijkomen of verdwijnen blijft de berekening werken zonder dat je iets hoeft aan te passen.
 
 Het handige hiervan is dus dat je niet meer voor elke letter afzonderlijk een :nth-of-type() selector hoeft te schrijven.
 
@@ -295,14 +295,14 @@ Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je 
 
 ### Saira Stencil
 1. Gebruik @font-face om het lettertype Saira Stencil in je CSS aan te roepen.
-2. Gebruik het lettertype Saira Stencil voor de `<h2>` in de eerste <section> met font-family.
+2. Gebruik het lettertype Saira Stencil voor de `<h2>` in de eerste `<section>` met font-family.
 3. Speel met de dikte en de breedte tot de `<h2>` op het voorbeeld lijkt.
 4. Speel in de :hover met de dikte en de breedte tot de `<h2>` op het voorbeeld lijkt.
 5. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Kablammo
 1. Gebruik @font-face om het lettertype Kablammo in je CSS aan te roepen.
-2. Gebruik het lettertype Kablammo voor de `<h2>` in de tweede <section> met font-family.
+2. Gebruik het lettertype Kablammo voor de `<h2>` in de tweede `<section>` met font-family.
 3. Zoek uit hoe de custom axis van Kablammo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
 4. Speel met de custom axis tot de `<h2>` op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
 5. Speel in de :hover met de custom axis tot de `<h2>` op het voorbeeld lijkt.
@@ -360,7 +360,7 @@ Nb: De gestapelde transition is al toegevoegd met calc() en sibling-index(). Die
 
 ### Poo
 1. Gebruik @font-face om het lettertype Poo in je CSS aan te roepen. Nb. Poo is een woff2 bestand (geen ttf).
-2. Gebruik het lettertype Poo voor de `<span>`s in de `<h2>` in de vierde <section> met font-family.
+2. Gebruik het lettertype Poo voor de `<span>`s in de `<h2>` in de vierde `<section>` met font-family.
 3. Zoek uit hoe de custom axis van Poo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
 4. Speel met de custom axes tot de `<h2>` op het voorbeeld lijkt. 
 5. Speel in de :hover met de custom axes tot de `<h2>` op het voorbeeld lijkt. Nb. Daarvoor heb je ook calc() en sibling-index() nodig.
@@ -370,7 +370,7 @@ Nb: De gestapelde transition is al toegevoegd met calc() en sibling-index(). Die
 
 Met @keyframes kun je in CSS animaties definiëren waarin je allerlei properties kunt animeren. Vervolgens koppel je de @keyframes aan de elementen die je wilt animeren.
 
-Zo kun je bijvoorbeeld de font-weight van een <h1> animeren:
+Zo kun je bijvoorbeeld de font-weight van een `<h1>` animeren:
 
 ```css
 @keyframes --font-weight-animatie {
