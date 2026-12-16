@@ -20,3 +20,38 @@ h1 {
   font-stretch: 75%;
 }
 ```
+
+## Variabele fonts gebruiken
+
+Een variabel font hoef je meestal maar één keer met @font-face te declareren. Je hebt voor verschillende gewichten dus geen aparte @font-face-declaraties meer nodig. 
+
+Het variabele font Saira bevat bijvoorbeeld alle font-weights tussen 100 en 900. In je CSS kun je daarmee alle gewichten in die range gebruiken. Voor italic-varianten heeft Saira wel een tweede font-bestand nodig. Daarvoor gebruik je een tweede @font-face-declaratie.
+
+```css
+@font-face {
+  font-family:"Noto Serif Variable";
+  src:url("../fonts/Saira-Variable.ttf");
+  font-style:normal;
+}
+
+@font-face {
+  font-family:"Noto Serif Variable";
+  src:url("../fonts/Saira-Italic-Variable.ttf");
+  font-style:italic;
+}
+```
+
+Net als bij gewone lettertypen kiest de browser voor elk HTML element automatisch de juiste variant op basis van font-weight en font-style. Daar hoef je niets voor te doen.
+
+Als je niet standaard varianten wilt gebruiken moet je dat aangeven in je CSS met font-weight en/of font-style:
+
+```css
+body {
+  font-family:"Noto Serif Variable", sans-serif;
+}
+
+h1 {
+  font-weight:100;
+  font-stretch:75%;
+}
+```
