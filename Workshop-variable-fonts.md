@@ -113,14 +113,14 @@ Om uit te zoeken welke custom axes en color pallettes een variabel heeft (en hoe
 
 ### Dyna puff
 1. Gebruik @font-face om het lettertype Dyna Puff in je CSS aan te roepen
-2. Gebruik het lettertype Dyna Puff voor alle <li>s in de eerste <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Dyna Puff.
-3. Vul de CSS in per <li>. Je gebruikt daarvoor de dikte en de breedte.
+2. Gebruik het lettertype Dyna Puff voor alle `<li>`s in de eerste `<ul>` met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Dyna Puff.
+3. Vul de CSS in per `<li>`. Je gebruikt daarvoor de dikte en de breedte.
 
 ### Honk
 1. Gebruik @font-face om het lettertype Honk in je CSS aan te roepen
-2. Gebruik het lettertype Honk voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Honk.
+2. Gebruik het lettertype Honk voor alle `<li>`s in de tweede `<ul>` met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Honk.
 3. Zoek uit hoe de custom axes van Honk heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Vul de CSS in per <li>. Je gebruikt daarvoor de morph en de shadow.
+4. Vul de CSS in per `<li>`. Je gebruikt daarvoor de morph en de shadow.
 
 ### Kalnia Glaze
 1. Gebruik @font-face om het lettertype Kalnia Glaze in je CSS aan te roepen
