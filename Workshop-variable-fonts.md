@@ -130,3 +130,56 @@ Om uit te zoeken welke custom axes en color pallettes een variabel heeft (en hoe
 5. Vul de CSS in per <li>. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
 
 *Manual Matuzovic heeft een artikel geschreven over [hoe @font-palette-values te gebruiken](https://www.matuzo.at/blog/2023/100daysof-day75).
+
+## Transitions
+Omdat variabele fonts alle waarden van een property bevatten kun je properties met een transition vloeiend van de ene in een andere waarde veranderen. Bijvoorbeeld van van font-weight:100 naar font-weight:900:
+
+```css
+h1 {
+  font-weight:100;
+
+  transition:1s;
+
+  &:hover {
+    font-weight:900;
+  }
+}
+```
+
+Block content from this web address
+
+## Custom axis
+Ook custom axis kun je op deze manier met een transition vloeiend veranderen. Bijvoorbeeld de Extrusion Depth van het Nabla lettertype:
+
+```css
+h1 {
+    font-variation-settings: "EDPT" 0;
+    transition:1s;
+
+    &:hover {
+        font-variation-settings: "EDPT" 200;
+    }
+}
+```
+
+Block content from this web address
+
+## Custom axes (meervoud)
+Om meerdere custom axes kun je met een transition veranderen. Dat doe je met een komma tussen de verschillende axis. Bijvoorbeeld de Extrusion Depth én de Edge Highlight van het Nabla lettertype:
+
+```css
+h1 {
+  font-variation-settings: 
+    "EDPT" 0,
+    "EHLT" 0;
+  transition:1s;
+
+  &:hover {
+    font-variation-settings:
+      "EDPT" 200,
+      "EHLT" 25;
+  }
+}
+```
+
+Block content from this web address
