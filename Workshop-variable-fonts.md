@@ -110,21 +110,21 @@ Gebruik de eigenschappen van de variabele fonts om alle blokjes de waarden te ge
 Om uit te zoeken welke custom axes en color pallettes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
 
 ### Dyna puff
-Stap 1: Gebruik @font-face om het lettertype Dyna Puff in je CSS aan te roepen
-Stap 2: Gebruik het lettertype Dyna Puff voor alle <li>s in de eerste <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Dyna Puff.
-Stap 3: Vul de CSS in per <li>. Je gebruikt daarvoor de dikte en de breedte.
+1. Gebruik @font-face om het lettertype Dyna Puff in je CSS aan te roepen
+2. Gebruik het lettertype Dyna Puff voor alle <li>s in de eerste <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Dyna Puff.
+3. Vul de CSS in per <li>. Je gebruikt daarvoor de dikte en de breedte.
 
 ### Honk
-Stap 1: Gebruik @font-face om het lettertype Honk in je CSS aan te roepen
-Stap 2: Gebruik het lettertype Honk voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Honk.
-Stap 3. Zoek uit hoe de custom axes van Honk heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-Stap 4: Vul de CSS in per <li>. Je gebruikt daarvoor de morph en de shadow.
+1. Gebruik @font-face om het lettertype Honk in je CSS aan te roepen
+2. Gebruik het lettertype Honk voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Honk.
+3. Zoek uit hoe de custom axes van Honk heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Vul de CSS in per <li>. Je gebruikt daarvoor de morph en de shadow.
 
 ### Kalnia Glaze
-Stap 1: Gebruik @font-face om het lettertype Kalnia Glaze in je CSS aan te roepen
-Stap 2: Gebruik het lettertype Kalnia Glaze voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Kalnia Glaze.
-Stap 3. Zoek uit hoe de custom axes en de color pallettes van Kalnia Glaze heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-Stap 4. Vul de vier @font-palette-values*. 
-Stap 5: Vul de CSS in per <li>. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
+1. Gebruik @font-face om het lettertype Kalnia Glaze in je CSS aan te roepen
+2. Gebruik het lettertype Kalnia Glaze voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Kalnia Glaze.
+3. Zoek uit hoe de custom axes en de color pallettes van Kalnia Glaze heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Vul de vier @font-palette-values*. 
+5. Vul de CSS in per <li>. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
 
 *Manual Matuzovic heeft een artikel geschreven over [hoe @font-palette-values te gebruiken](https://www.matuzo.at/blog/2023/100daysof-day75).
