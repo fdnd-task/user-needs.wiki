@@ -183,3 +183,184 @@ h1 {
 ```
 
 Block content from this web address
+
+## Staggered transitions
+Een gestapelde transition is een transition waarbij de letters van een woord een voor een veranderen, steeds met een kleine tussenpoos. Dit kan natuurlijk ook met woorden of andere elementen op je website.
+
+### Spannify
+Om de transition van de letters in een woord te kunnen stapelen, zet je elke letter in een <span>. Dit wordt ook wel spannify-en genoemd:
+
+```html
+<h1>
+  <span>A</span>
+  <span>B</span>
+  <span>C</span>
+</h1>
+```
+
+In de CSS kun je vervolgens een transition voor de spans maken:
+
+```css
+h1 {
+  span {
+    font-family:"Nabla Variable", sans-serif;
+    font-variation-settings:  "EDPT" 0, "EHLT" 0;
+    transition-duration:1s;
+  }
+}
+
+h1:hover {
+  span {
+    font-variation-settings:"EDPT" 200, "EHLT" 25;
+  }
+}
+```
+
+Op deze manier verloopt de transition voor elke <span> nog op hetzelfde moment. Door elke <span> een iets grotere transition-delay te geven, kun je de transitions na elkaar laten starten:
+
+```css
+h1 {
+  span {
+    font-family:"Nabla Variable", sans-serif;
+    font-variation-settings:  "EDPT" 0, "EHLT" 0;
+    transition-duration:1s;
+
+    &:nth-of-type(1) {
+      transition-delay:0s;
+    }
+    &:nth-of-type(2) {
+      transition-delay:.5s;
+    }
+    &:nth-of-type(3) {
+      transition-delay:1s;
+    }
+  }
+}
+
+h1:hover {
+  span {
+    font-variation-settings: "EDPT" 200, "EHLT" 25;
+  }
+}
+```
+
+
+### Sibling-index()
+Elke <span> handmatig een eigen transition-delay geven werkt prima, maar is wel bewerkelijk. Bovendien moet je je code aanpassen als er letters bijkomen of verdwijnen.
+
+Om een transition-delay te maken die zich automatisch aanpast aan het aantal letters, kun je sibling-index() gebruiken. De sibling-index() van een element geeft aan het hoeveelste kind van de parent het element is. Voor de eerste <span> is de sibling-index() 1, voor de tweede <span> 2, enzovoort.
+
+Met calc() - van calculate - kun je voor de transition-delay een berekening maken waarin je de sibling-index() vermenigvuldigt met een korte tijd:
+
+```css
+transition-delay:calc( sibling-index() * .5s );
+```
+
+Op deze manier wordt de transition-delay voor de eerste <span> .5s, voor de tweede <span> 1s, voor de derde <span> 1.5s, enzovoort. Als er letters bijkomen of verdwijnen blijft de berekening werken zonder dat je iets hoeft aan te passen.
+
+Het handige hiervan is dus dat je niet meer voor elke letter afzonderlijk een :nth-of-type() selector hoeft te schrijven.
+
+De hele code wordt dan:
+
+```css
+h1 {
+  span {
+    font-family:"Nabla Variable", sans-serif;
+    font-variation-settings: "EDPT" 0, "EHLT" 0;
+    transition-duration:1s;
+    transition-delay:calc( sibling-index() * .5s );
+  }
+}
+
+h1:hover {
+  span {
+    font-variation-settings:"EDPT" 200,"EHLT" 25;
+  }
+}
+```
+
+Block content from this web address
+
+## Oefening 2 - transition
+
+[code voor jou](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=coursefile&fileId=hwivi-dd-var-fonts-oefening2.zip)* (zip 1.4MB)
+[uitwerking](https://codepen.io/editor/shooft/pen/01a10c08-4dcf-77c3-859f-0cee9c5c92f1) (CodePen)
+*Nb. Vergeet de zip niet uit te pakken.
+
+### Opdracht
+Gebruik de eigenschappen van de variabele fonts om de transitie van de <h2> in de blokjes na te maken.
+
+Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
+
+### Saira Stencil
+1. Gebruik @font-face om het lettertype Saira Stencil in je CSS aan te roepen.
+2. Gebruik het lettertype Saira Stencil voor de <h2> in de eerste <section> met font-family.
+3. Speel met de dikte en de breedte tot de <h2> op het voorbeeld lijkt.
+4. Speel in de :hover met de dikte en de breedte tot de <h2> op het voorbeeld lijkt.
+5. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+### Kablammo
+1. Gebruik @font-face om het lettertype Kablammo in je CSS aan te roepen.
+2. Gebruik het lettertype Kablammo voor de <h2> in de tweede <section> met font-family.
+3. Zoek uit hoe de custom axis van Kablammo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+### Plastic
+1. Gebruik @font-face om het lettertype Plastic in je CSS aan te roepen. Nb. Cheeeze is een woff2 bestand (geen ttf).
+2. Gebruik het lettertype Plastic voor de <h2> in de derde <section> met font-family.
+3. Zoek uit hoe de custom axis van Plastic heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de dikte en de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de dikte en de custom axis tot de <h2> op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+### Cheeeze
+1. Gebruik @font-face om het lettertype Cheeeze in je CSS aan te roepen. Nb. Cheeeze is een woff2 bestand (geen ttf).
+2. Gebruik het lettertype Cheeeze voor de <h2> in de vierde <section> met font-family.
+3. Zoek uit hoe de custom axes van Kablammo heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt. 
+5. Speel in de :hover met de custom axes tot de <h2> op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+## Oefening 3 - staggered
+
+[code voor jou](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=coursefile&fileId=hwivi-dd-var-fonts-oefening3.zip)* (zip 2.4MB)
+[uitwerking](https://codepen.io/editor/shooft/pen/01a1131c-d5cf-709c-8904-2d369ba76c14) (CodePen)
+*Nb. Vergeet de zip niet uit te pakken.
+
+### Opdracht
+Gebruik de eigenschappen van de variabele fonts om de gestapelde transitie van de <h2> in de blokjes na te maken.
+
+Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
+
+### Noto Serif
+Stap 1: Gebruik @font-face om het lettertype Noto Serif in je CSS aan te roepen.
+Stap 2: Gebruik het lettertype Noto Serif voor de <span>s in de <h2> in de eerste <section> met font-family.
+Stap 3: Speel met de dikte tot de <h2> op het voorbeeld lijkt.
+Stap 4: Speel in de :hover met de dikte tot de <h2> op het voorbeeld lijkt.
+Nb: De gestapelde transition is al toegevoegd met calc() en sibling-index(). Die kun je als voorbeeld gebruiken voor de andere sommetjes.
+
+### Climate Crisis
+1. Gebruik @font-face om het lettertype Climate Crisis in je CSS aan te roepen.
+2. Gebruik het lettertype Climate Crisis voor de <span>s in de <h2> in de tweede <section> met font-family.
+3. Zoek uit hoe de custom axis van Climate Crisis heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+### Nabla
+1. Gebruik @font-face om het lettertype Nabla in je CSS aan te roepen.
+2. Gebruik het lettertype Nabla voor de <span>s in de <h2> in de derde <section> met font-family.
+3. Zoek uit hoe de custom axes van Nabla heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axes nodig).
+5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+### Poo
+1. Gebruik @font-face om het lettertype Poo in je CSS aan te roepen. Nb. Poo is een woff2 bestand (geen ttf).
+2. Gebruik het lettertype Poo voor de <span>s in de <h2> in de vierde <section> met font-family.
+3. Zoek uit hoe de custom axis van Poo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt. 
+5. Speel in de :hover met de custom axes tot de <h2> op het voorbeeld lijkt. Nb. Daarvoor heb je ook calc() en sibling-index() nodig.
+6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
