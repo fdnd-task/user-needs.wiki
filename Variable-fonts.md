@@ -66,3 +66,34 @@ Bij [Google fonts](https://fonts.google.com/?categoryFilters=Technology:%2FTechn
 Ook bij [Typotheque](https://www.typotheque.com/fonts/variable) kun je filteren op variabele fonts. Let op dat die fonts meestal niet gratis zijn.
 [V-fonts](https://v-fonts.com/) is een dienst die zich helemaal richt op variabale fonts. Let op dat niet alle fonts gratis zijn. Onder licenses kunt je filteren op gratis fonts.
 [fonts.xyz](https://www.fonts.xyz/discovery/?t=+features_variable) biedt (variabele) lettertypen aan van independent designers en foundries. De fonts zijn niet gratis, maar het initiatief is het ondersteunen waard.
+
+## Custom Axes
+Naast standaard eigenschappen - als dikte en breedte - kunnen letterontwerpers ook allerlei extra variabele eigenschappen aan een variabel font toevoegen. Die extra eigenschappen heten assen (axes in het Engels).
+
+Aan het lettertype Nabla zijn bijvoorbeeld een 3D-effect en een highlight-effect toegevoegd, waarvan je zelf kunt bepalen hoe sterk de effecten zijn.
+
+De @font-face declaratie is hetzelfde als voor gewone variabele fonts:
+
+```css
+@font-face {
+  font-family:"Nabla Variable";
+  src:url("../fonts/Nabla-Variable.ttf");
+}
+```
+
+Om de custom assen in te stellen gebruik je de font-variation-settings-property. Elke as heeft een naam die uit vier letters bestaat. Die naam gebruik je om de as een waarde te geven. Welke assen beschikbaar zijn en welke waarden je kunt gebruiken, vind je in de documentatie van het font.
+
+Bij Google Fonts kun je de informatie voor Nabla bijvoorbeeld bekijken door op de ⓘ‑knop naast de sliders te klikken:
+
+EDPT (Extrusion Depth): de diepte van het 3D-effect (0–200)
+EHLT (Edge Highlight): de sterkte van het highlight-effect (0–25)
+Nog handiger is om je font-bestand te slepen in de website [wakamaifondue.com/](https://wakamaifondue.com/). Dan krijg je een overzicht van alle eigenschappen en mogelijkheden van het lettertype, inclusief de variabele mogelijkheden.
+
+## Custom axis (meervoud)
+Als je meer extra eigenschappen (custom axes) tegelijkertijd wilt instellen, zet je er een komma tussen:
+
+```css
+h1 {
+  font-variation-settings: "EDPT" 200, "EHLT" 25;
+}
+```
