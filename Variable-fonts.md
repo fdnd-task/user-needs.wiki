@@ -55,3 +55,11 @@ h1 {
   font-stretch:75%;
 }
 ```
+
+## Variabele fonts vinden
+Veel font services bieden variabele font aan:
+
+Bij [Google fonts](https://fonts.google.com/?categoryFilters=Technology:%2FTechnology%2FVariable) kun je filteren op variabele fonts. Deze fonts zijn gratis te gebruiken. Nb. Je kunt/mag de Google fonts manier om de fonts te koppelen niet gebruiken. Je kunt de fonts wel downloaden en daarna met @font-face koppelen.
+Ook bij [Typotheque](https://www.typotheque.com/fonts/variable) kun je filteren op variabele fonts. Let op dat die fonts meestal niet gratis zijn.
+[V-fonts](https://v-fonts.com/) is een dienst die zich helemaal richt op variabale fonts. Let op dat niet alle fonts gratis zijn. Onder licenses kunt je filteren op gratis fonts.
+[fonts.xyz](https://www.fonts.xyz/discovery/?t=+features_variable) biedt (variabele) lettertypen aan van independent designers en foundries. De fonts zijn niet gratis, maar het initiatief is het ondersteunen waard.
