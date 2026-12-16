@@ -124,10 +124,10 @@ Om uit te zoeken welke custom axes en color pallettes een variabel heeft (en hoe
 
 ### Kalnia Glaze
 1. Gebruik @font-face om het lettertype Kalnia Glaze in je CSS aan te roepen
-2. Gebruik het lettertype Kalnia Glaze voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Kalnia Glaze.
+2. Gebruik het lettertype Kalnia Glaze voor alle `<li>`s in de tweede `<ul>` met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Kalnia Glaze.
 3. Zoek uit hoe de custom axes en de color pallettes van Kalnia Glaze heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
 4. Vul de vier @font-palette-values*. 
-5. Vul de CSS in per <li>. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
+5. Vul de CSS in per `<li>`. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
 
 *Manual Matuzovic heeft een artikel geschreven over [hoe @font-palette-values te gebruiken](https://www.matuzo.at/blog/2023/100daysof-day75).
 
@@ -295,34 +295,34 @@ Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je 
 
 ### Saira Stencil
 1. Gebruik @font-face om het lettertype Saira Stencil in je CSS aan te roepen.
-2. Gebruik het lettertype Saira Stencil voor de <h2> in de eerste <section> met font-family.
-3. Speel met de dikte en de breedte tot de <h2> op het voorbeeld lijkt.
-4. Speel in de :hover met de dikte en de breedte tot de <h2> op het voorbeeld lijkt.
-5. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+2. Gebruik het lettertype Saira Stencil voor de `<h2>` in de eerste <section> met font-family.
+3. Speel met de dikte en de breedte tot de `<h2>` op het voorbeeld lijkt.
+4. Speel in de :hover met de dikte en de breedte tot de `<h2>` op het voorbeeld lijkt.
+5. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Kablammo
 1. Gebruik @font-face om het lettertype Kablammo in je CSS aan te roepen.
-2. Gebruik het lettertype Kablammo voor de <h2> in de tweede <section> met font-family.
+2. Gebruik het lettertype Kablammo voor de `<h2>` in de tweede <section> met font-family.
 3. Zoek uit hoe de custom axis van Kablammo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
-5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de custom axis tot de `<h2>` op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de custom axis tot de `<h2>` op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Plastic
 1. Gebruik @font-face om het lettertype Plastic in je CSS aan te roepen. Nb. Cheeeze is een woff2 bestand (geen ttf).
-2. Gebruik het lettertype Plastic voor de <h2> in de derde <section> met font-family.
+2. Gebruik het lettertype Plastic voor de `<h2>` in de derde `<section>` met font-family.
 3. Zoek uit hoe de custom axis van Plastic heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de dikte en de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
-5. Speel in de :hover met de dikte en de custom axis tot de <h2> op het voorbeeld lijkt.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de dikte en de custom axis tot de `<h2>` op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de dikte en de custom axis tot de `<h2>` op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Cheeeze
 1. Gebruik @font-face om het lettertype Cheeeze in je CSS aan te roepen. Nb. Cheeeze is een woff2 bestand (geen ttf).
-2. Gebruik het lettertype Cheeeze voor de <h2> in de vierde <section> met font-family.
+2. Gebruik het lettertype Cheeeze voor de `<h2>` in de vierde `<section>` met font-family.
 3. Zoek uit hoe de custom axes van Kablammo heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt. 
-5. Speel in de :hover met de custom axes tot de <h2> op het voorbeeld lijkt.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de custom axes tot de `<h2>` op het voorbeeld lijkt. 
+5. Speel in de :hover met de custom axes tot de `<h2>` op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ## Oefening 3 - staggered
 
@@ -331,40 +331,40 @@ Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je 
 *Nb. Vergeet de zip niet uit te pakken.
 
 ### Opdracht
-Gebruik de eigenschappen van de variabele fonts om de gestapelde transitie van de <h2> in de blokjes na te maken.
+Gebruik de eigenschappen van de variabele fonts om de gestapelde transitie van de `<h2>` in de blokjes na te maken.
 
 Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
 
 ### Noto Serif
 Stap 1: Gebruik @font-face om het lettertype Noto Serif in je CSS aan te roepen.
-Stap 2: Gebruik het lettertype Noto Serif voor de <span>s in de <h2> in de eerste <section> met font-family.
-Stap 3: Speel met de dikte tot de <h2> op het voorbeeld lijkt.
-Stap 4: Speel in de :hover met de dikte tot de <h2> op het voorbeeld lijkt.
+Stap 2: Gebruik het lettertype Noto Serif voor de `<span>`s in de `<h2>` in de eerste `<section>` met font-family.
+Stap 3: Speel met de dikte tot de `<h2>` op het voorbeeld lijkt.
+Stap 4: Speel in de :hover met de dikte tot de `<h2>` op het voorbeeld lijkt.
 Nb: De gestapelde transition is al toegevoegd met calc() en sibling-index(). Die kun je als voorbeeld gebruiken voor de andere sommetjes.
 
 ### Climate Crisis
 1. Gebruik @font-face om het lettertype Climate Crisis in je CSS aan te roepen.
-2. Gebruik het lettertype Climate Crisis voor de <span>s in de <h2> in de tweede <section> met font-family.
+2. Gebruik het lettertype Climate Crisis voor de `<span>`s in de `<h2>` in de tweede `<section>` met font-family.
 3. Zoek uit hoe de custom axis van Climate Crisis heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de custom axis tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
-5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de custom axis tot de `<h2>` op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axis nodig).
+5. Speel in de :hover met de custom axis tot de `<h2>` op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Nabla
 1. Gebruik @font-face om het lettertype Nabla in je CSS aan te roepen.
-2. Gebruik het lettertype Nabla voor de <span>s in de <h2> in de derde <section> met font-family.
+2. Gebruik het lettertype Nabla voor de `<span>`s in de `<h2>` in de derde `<section>` met font-family.
 3. Zoek uit hoe de custom axes van Nabla heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axes nodig).
-5. Speel in de :hover met de custom axis tot de <h2> op het voorbeeld lijkt.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de custom axes tot de `<h2>` op het voorbeeld lijkt (daarvoor heb je de property font-variation-settings en de naam van de custom axes nodig).
+5. Speel in de :hover met de custom axis tot de `<h2>` op het voorbeeld lijkt.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ### Poo
 1. Gebruik @font-face om het lettertype Poo in je CSS aan te roepen. Nb. Poo is een woff2 bestand (geen ttf).
-2. Gebruik het lettertype Poo voor de <span>s in de <h2> in de vierde <section> met font-family.
+2. Gebruik het lettertype Poo voor de `<span>`s in de `<h2>` in de vierde <section> met font-family.
 3. Zoek uit hoe de custom axis van Poo heet door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
-4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt. 
-5. Speel in de :hover met de custom axes tot de <h2> op het voorbeeld lijkt. Nb. Daarvoor heb je ook calc() en sibling-index() nodig.
-6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+4. Speel met de custom axes tot de `<h2>` op het voorbeeld lijkt. 
+5. Speel in de :hover met de custom axes tot de `<h2>` op het voorbeeld lijkt. Nb. Daarvoor heb je ook calc() en sibling-index() nodig.
+6. Voeg een transition toe aan de de `<h2>` om de overgang soepel te laten verlopen.
 
 ## Animaties
 
