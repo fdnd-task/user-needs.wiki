@@ -146,7 +146,7 @@ h1 {
 }
 ```
 
-Block content from this web address
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a0f901-7138-75df-8ea9-495e210e241b)
 
 ## Custom axis
 Ook custom axis kun je op deze manier met een transition vloeiend veranderen. Bijvoorbeeld de Extrusion Depth van het Nabla lettertype:
@@ -162,7 +162,7 @@ h1 {
 }
 ```
 
-Block content from this web address
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a0f94a-1ec1-77de-a75a-070d805faee7)
 
 ## Custom axes (meervoud)
 Om meerdere custom axes kun je met een transition veranderen. Dat doe je met een komma tussen de verschillende axis. Bijvoorbeeld de Extrusion Depth én de Edge Highlight van het Nabla lettertype:
@@ -182,7 +182,7 @@ h1 {
 }
 ```
 
-Block content from this web address
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a0f954-296e-77ee-b3fa-82e60e881e7c)
 
 ## Staggered transitions
 Een gestapelde transition is een transition waarbij de letters van een woord een voor een veranderen, steeds met een kleine tussenpoos. Dit kan natuurlijk ook met woorden of andere elementen op je website.
