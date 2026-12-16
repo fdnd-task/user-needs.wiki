@@ -83,6 +83,22 @@ _💡 ProTip: Oefen tussendoor!!_
 
 ## Scoreboard 💯
 
+### Halve finale 1
+
+| Naam | Gemiddelde |
+|------|-----------:|
+|Maarten te Poele | 97.8 |
+|Rowan van Laar | 94.5 |
+|Kate Jadi | 93.7 |
+
+### Halve finale 2
+
+| Naam | Gemiddelde |
+|------|-----------:|
+|Tin Nguyen | 97.3 |
+| Sieuwke Sheta | 95.5 |
+| Kayleigh van der Ham | 94.3 |
+
 | # | Naam | Gemiddelde | Battles | 30-11 ([2](https://cssbattle.dev/play/2)) | 02-12 ([76](https://cssbattle.dev/play/76)) | 04-12 ([130](https://cssbattle.dev/play/130)) | 07-12 ([204](https://cssbattle.dev/play/204)) | 09-12 ([42](https://cssbattle.dev/play/42)) | 11-12 ([124](https://cssbattle.dev/play/124)) | 14-12 ([197](https://cssbattle.dev/play/197)) | 16-12 ([232](https://cssbattle.dev/play/232)) |
 |--:|------|-----------:|--------:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
 | 1 | Maarten te Poele | 97.8 | 8 | 100 | 89.7 | 99.9 | 99.6 | 97.7 | 97.7 | 98.7 | 99.4 |
@@ -122,5 +138,4 @@ _💡 ProTip: Oefen tussendoor!!_
 | 35 | Roxy Fokker | 18.7 | 2 | 99 | 50.3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 36 | Suus ten Voorde | 12 | 1 | 95.7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 37 | Luka Dujakovic | 11.4 | 1 | 0 | 0 | 0 | 0 | 90.9 | 0 | 0 | 0 |
-
 
