@@ -244,6 +244,7 @@ h1:hover {
 }
 ```
 
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a11349-8108-73eb-84b0-de19641f41fb)
 
 ### Sibling-index()
 Elke <span> handmatig een eigen transition-delay geven werkt prima, maar is wel bewerkelijk. Bovendien moet je je code aanpassen als er letters bijkomen of verdwijnen.
@@ -279,7 +280,7 @@ h1:hover {
 }
 ```
 
-Block content from this web address
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/01a1134f-66f9-7228-90d1-2499f08fb0d0)
 
 ## Oefening 2 - transition
 
@@ -364,3 +365,45 @@ Nb: De gestapelde transition is al toegevoegd met calc() en sibling-index(). Die
 4. Speel met de custom axes tot de <h2> op het voorbeeld lijkt. 
 5. Speel in de :hover met de custom axes tot de <h2> op het voorbeeld lijkt. Nb. Daarvoor heb je ook calc() en sibling-index() nodig.
 6. Voeg een transition toe aan de de <h2> om de overgang soepel te laten verlopen.
+
+## Animaties
+
+Met @keyframes kun je in CSS animaties definiëren waarin je allerlei properties kunt animeren. Vervolgens koppel je de @keyframes aan de elementen die je wilt animeren.
+
+Zo kun je bijvoorbeeld de font-weight van een <h1> animeren:
+
+```css
+@keyframes --font-weight-animatie {
+  0% {
+    font-weight:100;
+  }
+  100% {
+    font-weight:900;
+  }
+}
+
+h1 {
+  animation-name:--font-weight-animatie;
+  animation-duration:4s;
+  animation-iteration-count:infinite;
+  animation-direction:alternate;
+}
+```
+
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/019f7b60-703c-74b1-a360-51109eaa188f)
+
+### Spannify
+
+Met iets meer HTML en CSS kun je interessantere animaties maken.
+
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/019f56b8-036b-728b-bb25-102d9c5ad718)
+
+### Custom axes
+En ook custom assen kun je animeren:
+
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/019f8e3d-5d13-70d6-93f7-853fd63f1745)
+
+### Dynamisch
+Met (een beetje) JavaScript kun je variabele fonts ook dynamische aanpassen:
+
+[Bekijk op Codepen](https://codepen.io/editor/shooft/pen/019f7ae4-82b8-700f-9b46-0a4f81ebd63e)
