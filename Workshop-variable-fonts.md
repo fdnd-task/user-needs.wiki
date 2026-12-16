@@ -289,7 +289,7 @@ h1:hover {
 *Nb. Vergeet de zip niet uit te pakken.
 
 ### Opdracht
-Gebruik de eigenschappen van de variabele fonts om de transitie van de <h2> in de blokjes na te maken.
+Gebruik de eigenschappen van de variabele fonts om de transitie van de `<h2>` in de blokjes na te maken.
 
 Om uit te zoeken welke custom axes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
 
