@@ -56,6 +56,13 @@ h1 {
 }
 ```
 
+<iframe height="400" style="width: 99%;" scrolling="no" title="HWIVI - deep dive - css dive - variabel font" src="https://codepen.io/editor/shooft/embed/019f5696-7ac7-748e-a982-002261372071?default-tab=css%2Cresult&amp;theme-id=-3">
+  See the Pen <a rel="noopener" href="https://codepen.io/editor/shooft/pen/019f5696-7ac7-748e-a982-002261372071">
+  HWIVI - deep dive - css dive - variabel font</a> by Sanne (<a rel="noopener" href="https://codepen.io/shooft">@shooft</a>)
+  on <a rel="noopener" href="https://codepen.io">CodePen</a>.
+</iframe>
+
+
 ## Variabele fonts vinden
 Veel font services bieden variabele font aan:
 
