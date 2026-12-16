@@ -97,3 +97,34 @@ h1 {
   font-variation-settings: "EDPT" 200, "EHLT" 25;
 }
 ```
+
+## Oefening 1 - var fonts
+
+[code voor jou](https://dlo.mijnhva.nl/d2l/common/dialogs/quickLink/quickLink.d2l?ou=759393&type=coursefile&fileId=hwivi-dd-var-fonts-oefening1.zip)* (zip 1.8MB)
+[uitwerking](https://codepen.io/editor/shooft/pen/01a1020e-e1e3-781c-86c5-f13eebac923c) (CodePen)
+*Nb. Vergeet de zip niet uit te pakken.
+
+### Opdracht
+Gebruik de eigenschappen van de variabele fonts om alle blokjes de waarden te geven die in de blokjes staan.
+
+Om uit te zoeken welke custom axes en color pallettes een variabel heeft (en hoe die heten) kun je het font-bestand in de website [wakamaifondue.com](https://wakamaifondue.com/) slepen.
+
+### Dyna puff
+Stap 1: Gebruik @font-face om het lettertype Dyna Puff in je CSS aan te roepen
+Stap 2: Gebruik het lettertype Dyna Puff voor alle <li>s in de eerste <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Dyna Puff.
+Stap 3: Vul de CSS in per <li>. Je gebruikt daarvoor de dikte en de breedte.
+
+### Honk
+Stap 1: Gebruik @font-face om het lettertype Honk in je CSS aan te roepen
+Stap 2: Gebruik het lettertype Honk voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Honk.
+Stap 3. Zoek uit hoe de custom axes van Honk heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+Stap 4: Vul de CSS in per <li>. Je gebruikt daarvoor de morph en de shadow.
+
+### Kalnia Glaze
+Stap 1: Gebruik @font-face om het lettertype Kalnia Glaze in je CSS aan te roepen
+Stap 2: Gebruik het lettertype Kalnia Glaze voor alle <li>s in de tweede <ul> met font-family. Neem ook een fallback lettertype op voor als er iets misgaat met Kalnia Glaze.
+Stap 3. Zoek uit hoe de custom axes en de color pallettes van Kalnia Glaze heten door het font-bestand in [wakamaifondue.com](https://wakamaifondue.com/) te slepen.
+Stap 4. Vul de vier @font-palette-values*. 
+Stap 5: Vul de CSS in per <li>. Je gebruikt daarvoor de bevel, de shadow en de font palettes.
+
+*Manual Matuzovic heeft een artikel geschreven over [hoe @font-palette-values te gebruiken](https://www.matuzo.at/blog/2023/100daysof-day75).
