@@ -56,7 +56,7 @@ h1 {
 }
 ```
 
-See the Pen <a rel="noopener" href="https://codepen.io/editor/shooft/pen/019f5696-7ac7-748e-a982-002261372071">
+Bekijk de codepen op: <a rel="noopener" href="https://codepen.io/editor/shooft/pen/019f5696-7ac7-748e-a982-002261372071">
   HWIVI - deep dive - css dive - variabel font</a> by Sanne (<a rel="noopener" href="https://codepen.io/shooft">@shooft</a>)
 
 ## Variabele fonts vinden
